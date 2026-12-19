@@ -1,0 +1,8 @@
+---
+import media from '../data/media.json';
+import type { MediaKey } from '../data/catalogue';
+interface Props { name: MediaKey; alt: string; class?: string; sizes?: string; eager?: boolean; }
+const { name, alt, class: className = '', sizes = '(max-width: 700px) 92vw, 45vw', eager = false } = Astro.props;
+const image = media[name];
+---
+<img class={className} src={image.src} srcset={image.srcset} sizes={sizes} alt={alt} width={image.width} height={image.height} loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : 'auto'} decoding="async" />

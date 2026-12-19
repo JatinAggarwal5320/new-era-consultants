@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1600" viewBox="0 0 1600 1600" fill="none">
+ <defs><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1600" gradientUnits="userSpaceOnUse"><stop stop-color="#c9a96e" stop-opacity=".02"/><stop offset=".3" stop-color="#c9a96e" stop-opacity=".14"/><stop offset=".7" stop-color="#c9a96e" stop-opacity=".14"/><stop offset="1" stop-color="#c9a96e" stop-opacity=".02"/></linearGradient></defs>
+ <g stroke="url(#fade)" stroke-width=".7"><path d="M35 0v1600M52 0v1600M1548 0v1600M1565 0v1600"/><path d="M79 1470V320a118 118 0 0 1 236 0v1150M96 1470V320a101 101 0 0 1 202 0v1150M1285 1470V320a118 118 0 0 1 236 0v1150M1302 1470V320a101 101 0 0 1 202 0v1150"/><path d="M35 130h280M35 147h280M1285 130h280M1285 147h280M35 1510h280M35 1527h280M1285 1510h280M1285 1527h280"/><path d="m189 800 8-13 8 13-8 13-8-13Zm1206 0 8-13 8 13-8 13-8-13Z"/></g>
+</svg>

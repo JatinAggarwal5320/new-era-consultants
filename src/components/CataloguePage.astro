@@ -1,0 +1,44 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import Footer from './Footer.astro';
+import DesignCard from './DesignCard.astro';
+import Ornament from './Ornament.astro';
+import Arrow from './Arrow.astro';
+import { designs, families, filters, matchesCategory } from '../data/catalogue';
+import '../styles/catalogue.css';
+interface Props { categoryId?: string; }
+const { categoryId = 'all' } = Astro.props;
+const selected = filters.find(filter => filter.id === categoryId)!;
+const filterHref = (id: string) => id === 'all' ? '/collections/' : `/collections/${id}/`;
+---
+<SiteLayout title={`${selected.id === 'all' ? 'The Collection' : selected.title} — New Era Consultants`} description={`Explore ${selected.count} ${selected.id === 'all' ? 'furniture and fitted interior' : selected.title.toLowerCase()} design references with New Era Consultants, New Delhi.`}>
+  <main id="main" class="catalogue-page" data-active-category={categoryId}>
+    <section class="catalogue-heading page-width">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>The Collection</span></nav>
+      <div class="catalogue-title" data-reveal><p class="eyebrow">FURNITURE & FITTED INTERIORS</p><Ornament /><h1>The Collection</h1><p>Find the piece. Discover the possibilities.</p><div class="catalogue-summary"><span>{designs.length} DESIGNS</span><i>◆</i><span>{families.length} COLLECTIONS</span><i>◆</i><a href="/#hardware">EXPLORE HARDWARE <Arrow /></a></div></div>
+    </section>
+    <section class="catalogue-layout page-width" aria-label="Browse designs">
+      <aside class="catalogue-sidebar">
+        <p class="eyebrow">BROWSE THE COLLECTION</p>
+        <nav aria-label="Design categories" class="category-links">
+          {['', 'Furniture', 'Fitted interiors'].map(group => <div class="filter-group">{group && <h2>{group}</h2>}{filters.filter(filter => filter.group === group).map(filter => <a href={filterHref(filter.id)} data-filter={filter.id} class:list={['category-link', { active: filter.id === categoryId }]} aria-current={filter.id === categoryId ? 'page' : undefined}><span>{filter.title}</span><span>{filter.count}</span></a>)}</div>)}
+        </nav>
+        <div class="sidebar-enquiry"><Ornament compact /><p>Have a space in mind?</p><a href="mailto:sales.newera23@gmail.com">Speak to New Era <Arrow /></a></div>
+      </aside>
+      <div class="catalogue-results">
+        <div class="catalogue-toolbar js-catalogue-controls" hidden>
+          <div class="search-field"><label for="design-search">FIND A DESIGN</label><div><svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor"/><path d="m15.5 15.5 5 5" stroke="currentColor"/></svg><input type="search" id="design-search" placeholder="Search a name or reference" autocomplete="off" /><button type="button" id="clear-search" aria-label="Clear search" hidden>×</button></div></div>
+          <div class="mobile-category"><label for="category-select">COLLECTION</label><select id="category-select">{filters.map(filter => <option value={filter.id} selected={filter.id === categoryId}>{filter.title} ({filter.count})</option>)}</select></div>
+          <div class="sort-field"><label for="design-sort">SORT BY</label><select id="design-sort"><option value="curated">Curated order</option><option value="name">Name, A–Z</option><option value="reference">Design reference</option></select></div>
+        </div>
+        <div class="results-heading"><h2 id="results-title">{selected.title}</h2><p id="results-count" aria-live="polite" aria-atomic="true">{selected.count} designs</p></div>
+        <div class="catalogue-grid" id="catalogue-grid">{designs.map((design,index) => <DesignCard design={design} index={index} catalogue hidden={!matchesCategory(design, categoryId)} />)}</div>
+        <div class="catalogue-empty" id="catalogue-empty" hidden><Ornament compact /><h3>No matching designs</h3><p>Try a broader name or reference, or explore another collection.</p><button type="button" class="pill-link" id="reset-filters">View all designs <Arrow direction="right" /></button></div>
+        <div class="catalogue-pagination js-catalogue-controls" hidden><p id="showing-count"></p><button class="pill-link" id="show-more" type="button">Discover more designs <span aria-hidden="true">↓</span></button></div>
+      </div>
+    </section>
+    <section class="collection-enquiry page-width" data-reveal><Ornament compact /><h2>A Design for Your Space</h2><p>Share a design reference with us to discuss the details.</p><a class="primary-cta" href="mailto:sales.newera23@gmail.com">Enquire with New Era <Arrow direction="right" /></a></section>
+  </main>
+  <Footer />
+  <script>import '../scripts/catalogue.js';</script>
+</SiteLayout>

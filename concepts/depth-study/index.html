@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#eeece5" />
+    <title>New Era — A different point of view</title>
+    <link rel="stylesheet" href="./study.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./node_modules/three/build/three.module.js",
+          "three/addons/": "./node_modules/three/examples/jsm/"
+        }
+      }
+    </script>
+    <script src="./study.js" type="module"></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <a class="brand" href="./" aria-label="New Era Consultants motion study">
+        <span class="brand-symbol" aria-hidden="true">NE</span>
+        <span class="brand-name">NEW ERA<br />CONSULTANTS</span>
+      </a>
+      <p class="study-id"><span class="status-dot" aria-hidden="true"></span> INTERACTION STUDY <span class="edition">/ 01</span></p>
+    </header>
+
+    <main>
+      <div class="intro-label"><span>OBJECTS. MATERIALS. PERSPECTIVE.</span><span class="intro-line" aria-hidden="true"></span></div>
+      <section class="study-layout" aria-labelledby="study-title">
+        <div class="editorial">
+          <p class="eyebrow">A CLOSER CONNECTION</p>
+          <h1 id="study-title">A different<br />point of <em>view.</em></h1>
+          <p class="intro-copy">Some details deserve more than a glance.<br class="desktop-break" /> Turn them. Touch the light. Find your finish.</p>
+
+          <fieldset class="finishes" disabled>
+            <legend>01 <span>CHOOSE A FINISH</span></legend>
+            <div class="swatch-row">
+              <button class="finish is-selected" type="button" data-finish="brass" aria-label="Brushed brass" aria-pressed="true"><span class="swatch swatch-brass"></span><span class="finish-check" aria-hidden="true">✓</span></button>
+              <button class="finish" type="button" data-finish="steel" aria-label="Satin steel" aria-pressed="false"><span class="swatch swatch-steel"></span><span class="finish-check" aria-hidden="true">✓</span></button>
+              <button class="finish" type="button" data-finish="graphite" aria-label="Graphite" aria-pressed="false"><span class="swatch swatch-graphite"></span><span class="finish-check" aria-hidden="true">✓</span></button>
+              <span class="finish-name" id="finish-name">Brushed brass</span>
+            </div>
+          </fieldset>
+
+          <button class="assembly-button" id="assembly-button" aria-pressed="false" type="button" disabled>
+            <span class="assembly-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span id="assembly-label">Separate the layers</span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </button>
+          <p class="concept-note">Concept model · material and motion exploration</p>
+        </div>
+
+        <div class="object-column">
+          <div class="viewer" id="viewer" role="region" aria-label="Interactive concept door pull">
+            <div class="viewer-grid" aria-hidden="true"></div>
+            <span class="object-index" aria-hidden="true">N° 001</span>
+            <span class="object-kind">THE EVERYDAY, RECONSIDERED</span>
+            <div class="loading-state" id="loading-state" role="status"><span></span><p>Setting the light…</p></div>
+            <div class="fallback" id="viewer-fallback" hidden>
+              <svg viewBox="0 0 320 440" role="img" aria-label="Concept brass pull on a walnut panel"><defs><linearGradient id="wood" x2="1" y2="0"><stop stop-color="#573c2a"/><stop offset=".5" stop-color="#8c6646"/><stop offset="1" stop-color="#4a3326"/></linearGradient><linearGradient id="brass" x2="1" y2="0"><stop stop-color="#71562b"/><stop offset=".4" stop-color="#e2c58b"/><stop offset=".7" stop-color="#b28c49"/><stop offset="1" stop-color="#665027"/></linearGradient></defs><path d="M80 30 265 62v340L80 370Z" fill="#3f2b22"/><path d="M60 25 245 57v340L60 365Z" fill="url(#wood)"/><ellipse cx="150" cy="110" rx="19" ry="22" fill="url(#brass)"/><ellipse cx="150" cy="310" rx="19" ry="22" fill="url(#brass)"/><path d="M150 110h23q12 0 12 16v168q0 16-12 16h-23" fill="none" stroke="url(#brass)" stroke-width="18" stroke-linecap="round"/></svg>
+              <p>Interactive preview unavailable in this browser.</p>
+            </div>
+            <div class="pointer-cue" id="pointer-cue" aria-hidden="true"><span>↔</span> DRAG</div>
+            <div class="viewer-caption"><span class="tiny-cross" aria-hidden="true">+</span><span id="viewer-hint">MOVE TO SHIFT THE LIGHT · DRAG TO ROTATE</span></div>
+          </div>
+          <div class="viewer-tools" role="group" aria-label="Adjust the product view">
+            <span class="view-label">02 <span>CHANGE YOUR PERSPECTIVE</span></span>
+            <div class="tool-buttons">
+              <button type="button" id="rotate-left" aria-label="Rotate left" disabled>↶</button>
+              <button type="button" id="rotate-right" aria-label="Rotate right" disabled>↷</button>
+              <span class="tool-divider" aria-hidden="true"></span>
+              <button type="button" id="zoom-in" aria-label="Zoom in" disabled>+</button>
+              <button type="button" id="zoom-out" aria-label="Zoom out" disabled>−</button>
+              <button type="button" class="reset" id="reset-view" disabled>Reset view</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <p class="sr-only" id="study-announcement" aria-live="polite"></p>
+    </main>
+
+    <footer class="study-footer"><span>DESIGNED TO BE EXPLORED.</span><span>FURNITURE & INTERIORS <span class="footer-dot">•</span> HARDWARE</span><span class="footer-mark" aria-hidden="true">N / E</span></footer>
+  </body>
+</html>

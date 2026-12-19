@@ -1,0 +1,72 @@
+{
+  "source_archive": "WhatsApp Unknown 2026-12-19 at 17.05.26.zip",
+  "provenance": "User supplied in this conversation",
+  "notes": "Room labels describe visible content; product identities and project details are not inferred. Files are byte-for-byte copies.",
+  "assets": [
+    {
+      "file": "living-room-01.jpg",
+      "original_filename": "WhatsApp Image 2026-12-19 at 17.02.02.jpeg",
+      "room_group": "living-room",
+      "bytes": 215738,
+      "sha256": "4fa00f9182243ee1dc1047278293b5c6f6181f45d150a4d3c138be999eb9bd5f",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "file": "bedroom-a-01.jpg",
+      "original_filename": "WhatsApp Image 2026-12-19 at 17.02.03.jpeg",
+      "room_group": "bedroom-a",
+      "bytes": 208837,
+      "sha256": "aec409051f148443736e98bdaa9a04209cdb97b50456b8f97725e7e5a61a6081",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "file": "living-room-02.jpg",
+      "original_filename": "WhatsApp Image 2026-12-19 at 17.02.03 (1).jpeg",
+      "room_group": "living-room",
+      "bytes": 220424,
+      "sha256": "6117e4bb5a6a5101fc4e2dc814c4bd3248c6397c25abc95bc75d3954b03657b3",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "file": "bedroom-a-02.jpg",
+      "original_filename": "WhatsApp Image 2026-12-19 at 17.02.03 (2).jpeg",
+      "room_group": "bedroom-a",
+      "bytes": 245284,
+      "sha256": "73464d703fefc240466dad99940cce56e7b835027d6ab30a30bfaa4f26ec11f3",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "file": "bedroom-b-01.jpg",
+      "original_filename": "WhatsApp Image 2026-12-19 at 17.02.03 (3).jpeg",
+      "room_group": "bedroom-b",
+      "bytes": 257384,
+      "sha256": "0169954752c4e63f2d6ffd0159f29e06ae7bfc016d13d0baf0edc8df9dd0417d",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "file": "bedroom-b-02.jpg",
+      "original_filename": "WhatsApp Image 2026-12-19 at 17.02.04.jpeg",
+      "room_group": "bedroom-b",
+      "bytes": 269318,
+      "sha256": "5967da1fb33e4311f429136ba72a86bda1c2924edc2cef48af3136065e0fe8bd",
+      "width": 1200,
+      "height": 1600
+    },
+    {
+      "file": "living-room-walkthrough.mp4",
+      "original_filename": "WhatsApp Video 2026-12-19 at 17.02.04.mp4",
+      "room_group": "living-room",
+      "bytes": 5586422,
+      "sha256": "7d8dd169757890173e00736bb014b6cefe75f2fa3a4faf3f9d3185fb8ee6d386",
+      "width": 1024,
+      "height": 576,
+      "duration_seconds": 26.7,
+      "has_audio": true
+    }
+  ]
+}
