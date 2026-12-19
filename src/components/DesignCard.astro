@@ -1,0 +1,30 @@
+---
+import Photo from './Photo.astro';
+import Arrow from './Arrow.astro';
+import { designHref, type Design } from '../data/catalogue';
+interface Props { design: Design; index?: number; preview?: boolean; catalogue?: boolean; hidden?: boolean; }
+const { design, index = 0, preview = false, catalogue = false, hidden = false } = Astro.props;
+const Tag = preview ? 'button' : 'a';
+---
+<Tag
+  class:list={['design-card', 'depth-surface', { 'catalogue-card': catalogue, 'interior-card': design.kind === 'room' }]}
+  type={preview ? 'button' : undefined}
+  href={preview ? undefined : designHref(design.id)}
+  data-design={preview ? design.id : undefined}
+  data-design-id={design.id}
+  data-category={design.categoryId}
+  data-collection={catalogue ? design.collection : undefined}
+  data-search={`${design.title} ${design.reference || ''} ${design.category} ${design.categoryId}`.toLowerCase()}
+  data-order={index}
+  data-depth="0.8"
+  data-reveal
+  style={`--reveal-delay:${index % 4 * 65}ms`}
+  hidden={hidden}
+>
+  <span class="design-photo">
+    <Photo name={design.image} alt={`${design.title}${design.reference ? `, ${design.reference}` : ''}`} sizes="(max-width: 560px) 44vw, (max-width: 1000px) 42vw, 25vw" />
+    <span class="card-light" aria-hidden="true"></span>
+    <span class="design-discover">{preview ? 'TAKE A CLOSER LOOK' : 'VIEW DESIGN'} <Arrow /></span>
+  </span>
+  <span class="design-caption"><span><span class="design-category">{design.category}</span><span class="design-title">{design.title}</span></span><span class="design-reference">{design.reference || 'FITTED INTERIORS'}</span></span>
+</Tag>

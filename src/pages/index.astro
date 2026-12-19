@@ -1,0 +1,80 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import Photo from '../components/Photo.astro';
+import Footer from '../components/Footer.astro';
+import DesignCard from '../components/DesignCard.astro';
+import Arrow from '../components/Arrow.astro';
+import HardwareStudy from '../components/HardwareStudy.astro';
+import Ornament from '../components/Ornament.astro';
+import { collections, designs, rooms, featuredDesigns, collectionHref } from '../data/catalogue';
+import media from '../data/media.json';
+const featured = featuredDesigns;
+const usedMedia = Object.fromEntries([...new Set([...featured.map(design => design.image), ...rooms.map(room => room.image)])].map(key => [key, media[key]]));
+const email = 'sales.newera23@gmail.com';
+---
+<SiteLayout>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-composition" data-parallax="65">
+        <div class="hero-visual-wrap">
+          <div class="hero-visual depth-surface" data-depth="0.55">
+            <picture class="hero-artwork"><source media="(max-width: 800px)" srcset={media.heroConceptMobile.srcset} sizes="(max-width: 560px) 650px, 900px" /><Photo name="heroConcept" alt="Concept interior with dark marble, antique brass detailing and upholstered seating" class="hero-photo" sizes="100vw" eager /></picture>
+            <span class="photo-light" aria-hidden="true"></span>
+          </div>
+        </div>
+        <div class="hero-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="hero-copy">
+          <p class="eyebrow">NEW ERA CONSULTANTS <span>◆</span> NEW DELHI</p>
+          <Ornament />
+          <h1 id="hero-heading"><span>The Art of</span><strong>Living Well</strong></h1>
+          <p class="hero-description">Furniture, fitted interiors and architectural hardware.</p>
+          <div class="hero-actions"><a class="pill-link primary-cta" href="/collections/">Discover the collections <Arrow direction="right" /></a><a class="hero-room-link" href="#spaces">Explore real spaces <Arrow /></a></div>
+        </div>
+        <a class="hero-scroll" href="#collections">SCROLL TO DISCOVER</a>
+        <span class="hero-photo-caption"><span>THE NEW ERA PERSPECTIVE</span><span>CONCEPT INTERIOR</span></span>
+      </div>
+      <div class="hero-baseline page-width"><a href="/collections/">Furniture & Fitted Interiors</a><Ornament compact /><a href="#hardware">Architectural Hardware</a></div>
+    </section>
+
+    <section class="introduction page-width" id="about" aria-labelledby="intro-heading">
+      <p class="eyebrow">THE WORLD OF NEW ERA</p>
+      <div><h2 id="intro-heading">From the room<br />to the smallest detail.</h2><p>Seating and bedroom furniture. Kitchens and wardrobes. Doors and architectural hardware. Explore the pieces and fitted spaces that bring a complete home together.</p></div>
+      <Ornament compact />
+    </section>
+
+    <section class="collections-section page-width section-space" id="collections" aria-labelledby="collections-heading">
+      <div class="section-heading"><div><p class="eyebrow">FURNITURE & FITTED INTERIORS</p><h2 id="collections-heading">The Collections</h2><Ornament compact /></div><p>Discover the range, room by room.</p></div>
+      <div class="collection-grid">{collections.map((collection, index) => <a href={collectionHref(collection.id)} class:list={['collection-card', 'depth-surface', { 'object-card': collection.kind === 'object' }]} data-depth="0.7" data-reveal style={`--reveal-delay:${index % 3 * 80}ms`}>
+        <span class="collection-image"><Photo name={collection.image} alt={`${collection.title} design reference`} sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 29vw" /><span class="card-number">0{index + 1}</span><span class="round-arrow"><Arrow /></span><span class="collection-corners" aria-hidden="true"></span></span>
+        <span class="collection-title">{collection.title}</span><span class="collection-subtitle">{collection.subtitle}</span><span class="collection-count">{collection.count} DESIGNS</span>
+      </a>)}</div>
+    </section>
+
+    <section class="featured-section section-space" aria-labelledby="featured-heading">
+      <div class="page-width"><div class="section-heading"><div><p class="eyebrow">FROM THE COLLECTION</p><h2 id="featured-heading">Selected Pieces</h2><Ornament compact /></div><p>A closer look at seating, tables and bedroom furniture.</p></div></div>
+      <div class="design-rail home-design-grid" id="design-rail">{featured.map((design, index) => <DesignCard design={design} index={index} preview />)}</div>
+      <div class="catalogue-invitation page-width" data-reveal><div><span class="catalogue-total">{designs.length}</span><span class="eyebrow">DESIGNS TO DISCOVER<br />ACROSS {16} COLLECTIONS</span></div><a class="pill-link primary-cta" href="/collections/">Explore the full collection <Arrow direction="right" /></a></div>
+    </section>
+
+    <HardwareStudy />
+
+    <section class="spaces-section page-width section-space" id="spaces" aria-labelledby="spaces-heading">
+      <div class="section-heading"><div><p class="eyebrow">EXPLORE A SPACE</p><h2 id="spaces-heading">Inside the Room</h2><Ornament compact /></div><p>Explore the furniture, surfaces and details in real rooms.</p></div>
+      <div class="room-tabs" role="group" aria-label="Choose a room">{rooms.map((room, index) => <button class:list={['room-tab', { active: index === 0 }]} type="button" data-room-tab={room.id} aria-pressed={index === 0 ? 'true' : 'false'}><span>0{index + 1}</span>{room.label}</button>)}</div>
+      <div class="room-showcase"><button class="room-picture depth-surface" type="button" data-current-room="living" data-depth="0.55" data-parallax="35" aria-label="Explore the selected room"><Photo name="livingTwo" alt="The living room with curved seating and teal accent chairs" class="room-main-photo" sizes="(max-width: 800px) 92vw, 65vw" /><span class="room-open-cue">STEP INSIDE <Arrow /></span></button><div class="room-story"><span class="room-story-number" aria-hidden="true">01</span><h3 id="room-story-title">{rooms[0].title}</h3><p id="room-story-description">{rooms[0].description}</p><button class="text-link" type="button" data-open-current-room>Explore this space <Arrow /></button><span class="room-story-footnote">A CLOSER VIEW OF REAL SPACES</span></div></div>
+    </section>
+
+    <section class="perspective-band"><div class="page-width perspective-inner"><Ornament compact /><p>Furniture. Interiors.<br />Architectural Hardware.</p><a class="text-link" href="#hardware">Explore the finishing details <Arrow /></a></div></section>
+
+    <section class="contact-section page-width section-space" id="contact" aria-labelledby="contact-heading"><div class="contact-frame" aria-hidden="true"></div><p class="eyebrow">NEW ERA CONSULTANTS</p><Ornament /><div class="contact-main"><h2 id="contact-heading">Let’s Discuss<br />Your Space</h2><p>For furniture, fitted interiors and architectural hardware.</p><a class="contact-orbit primary-cta" href={`mailto:${email}`} aria-label={`Email New Era Consultants at ${email}`}><span>ENQUIRE WITH NEW ERA</span><Arrow direction="right" /></a></div><div class="contact-details"><a href={`mailto:${email}`}>{email}</a><span>NEW DELHI, INDIA</span></div></section>
+  </main>
+
+  <Footer />
+
+  <dialog class="design-dialog" id="design-dialog" aria-labelledby="dialog-design-title"><button class="dialog-close" type="button" data-close-dialog aria-label="Close design gallery" autofocus>×</button><div class="design-dialog-grid"><div class="dialog-image-wrap"><img id="dialog-design-image" src={media.chairOak.src} alt="" width="1200" height="1200" loading="lazy" /><span class="dialog-image-label">THE NEW ERA EDIT</span></div><div class="dialog-design-copy"><p class="eyebrow" id="dialog-design-category"></p><h2 id="dialog-design-title"></h2><p class="dialog-reference" id="dialog-design-reference"></p><p id="dialog-design-description"></p><a class="pill-link" id="dialog-design-inquiry" href={`mailto:${email}`}>Ask about this design <span><Arrow /></span></a><a class="text-link" id="dialog-design-page" href="/collections/">View design page <Arrow /></a><div class="dialog-related"><p class="eyebrow" id="dialog-gallery-title">CONTINUE EXPLORING</p><div id="dialog-gallery" class="dialog-gallery"></div></div></div></div></dialog>
+
+  <dialog class="room-dialog" id="room-dialog" aria-labelledby="room-dialog-title"><button class="dialog-close" type="button" data-close-dialog aria-label="Close room explorer" autofocus>×</button><div class="room-dialog-top"><p class="eyebrow">EXPLORE A SPACE</p><h2 id="room-dialog-title"></h2><p>Choose a detail. Take a closer look.</p></div><div class="room-explorer-grid"><div class="room-explorer-image"><img id="room-dialog-image" src={media.livingTwo.src} alt="" width="1600" height="1200" loading="lazy" /><div id="room-hotspots"></div></div><div class="room-explorer-detail"><span class="eyebrow">IN THE ROOM</span><h3 id="room-point-title"></h3><p id="room-point-text" aria-live="polite"></p><a class="text-link" href="#collections" data-close-to-collections>Discover the collections <Arrow /></a><button class="text-link video-link" type="button" id="show-room-video">Watch the walkthrough <span aria-hidden="true">▷</span></button></div></div><video id="room-video" controls playsinline preload="none" hidden poster={media.livingTwo.src}><source src="/media/living-walkthrough.mp4" type="video/mp4" /></video></dialog>
+
+  <script id="catalogue-data" type="application/json" set:html={JSON.stringify({ designs: featured, rooms, media: usedMedia, email }).replace(/</g, '\\u003c')} />
+  <script>import '../scripts/home.js';</script>
+</SiteLayout>

@@ -1,0 +1,27 @@
+---
+import Logo from './Logo.astro';
+import Arrow from './Arrow.astro';
+import { collections, collectionHref } from '../data/catalogue';
+---
+<header class="site-header" id="site-header">
+  <div class="header-meta"><span>NEW DELHI, INDIA</span><span>FURNITURE <i>◆</i> INTERIORS <i>◆</i> ARCHITECTURAL HARDWARE</span><a href="/#contact">ENQUIRIES</a></div>
+  <div class="header-inner">
+    <Logo />
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <details class="collection-menu">
+        <summary>Furniture & Interiors <svg width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true"><path d="m1 1 4 4 4-4" stroke="currentColor" /></svg></summary>
+        <div class="collection-dropdown">
+          <p class="eyebrow">THE COLLECTIONS</p>
+          <div class="dropdown-links">{collections.map(collection => <a href={collectionHref(collection.id)}>{collection.title}<Arrow /></a>)}</div>
+          <a href="/collections/" class="text-link">Explore all designs <Arrow direction="right" /></a>
+        </div>
+      </details>
+      <a href="/#hardware">Hardware</a>
+      <a href="/#spaces">Inspiration</a>
+      <a href="/#about">New Era</a>
+      <a class="nav-contact" href="/#contact">Enquire <Arrow /></a>
+    </nav>
+  </div>
+  <noscript><style>.menu-toggle{display:none!important}</style><nav class="no-script-nav" aria-label="Page navigation"><a href="/collections/">All designs</a><a href="/#hardware">Hardware</a><a href="/#spaces">Inspiration</a><a href="/#contact">Enquire</a></nav></noscript>
+</header>

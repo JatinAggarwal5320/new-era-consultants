@@ -1,0 +1,32 @@
+---
+import Header from '../components/Header.astro';
+import '../styles/global.css';
+import '../styles/motion.css';
+const { title = 'New Era Consultants — The Art of Living Well', description = 'Furniture, fitted interiors and architectural hardware. Explore the collections with New Era Consultants, New Delhi.' } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#090908" />
+    <meta name="color-scheme" content="dark" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+  </head>
+  <body>
+    {Astro.url.pathname === '/' && <div class="brand-intro" aria-hidden="true"><div class="intro-rule"></div><div class="intro-identity"><span class="logo-mark">NE</span><span class="intro-wordmark">NEW ERA CONSULTANTS</span></div><div class="intro-rule"></div></div>}
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <Header />
+    <slot />
+    <script>import '../scripts/site.js';</script>
+  </body>
+</html>

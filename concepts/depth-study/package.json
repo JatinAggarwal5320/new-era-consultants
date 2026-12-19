@@ -1,0 +1,10 @@
+{
+  "name": "new-era-depth-study",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Isolated interactive material and pointer-motion study for New Era Consultants.",
+  "dependencies": {
+    "three": "0.187.0"
+  }
+}

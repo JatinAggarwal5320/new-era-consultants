@@ -1,0 +1,7 @@
+---
+const { href = '/', footer = false } = Astro.props;
+---
+<a href={href} class:list={['nav-logo', { 'footer-logo': footer }]} aria-label="New Era Consultants home">
+  <div class="logo-mark">NE</div>
+  <div class="logo-text">New Era<br />Consultants</div>
+</a>

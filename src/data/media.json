@@ -1,0 +1,1192 @@
+{
+  "livingOne": {
+    "src": "/media/livingOne-4fa00f91-1600.webp",
+    "srcset": "/media/livingOne-4fa00f91-480.webp 480w, /media/livingOne-4fa00f91-960.webp 960w, /media/livingOne-4fa00f91-1600.webp 1600w",
+    "width": 1600,
+    "height": 1200,
+    "provenance": "User photo"
+  },
+  "livingTwo": {
+    "src": "/media/livingTwo-6117e4bb-1600.webp",
+    "srcset": "/media/livingTwo-6117e4bb-480.webp 480w, /media/livingTwo-6117e4bb-960.webp 960w, /media/livingTwo-6117e4bb-1600.webp 1600w",
+    "width": 1600,
+    "height": 1200,
+    "provenance": "User photo"
+  },
+  "bedroomA": {
+    "src": "/media/bedroomA-aec40905-1200.webp",
+    "srcset": "/media/bedroomA-aec40905-480.webp 480w, /media/bedroomA-aec40905-960.webp 960w, /media/bedroomA-aec40905-1200.webp 1200w",
+    "width": 1200,
+    "height": 1600,
+    "provenance": "User photo"
+  },
+  "bedroomB": {
+    "src": "/media/bedroomB-5967da1f-1200.webp",
+    "srcset": "/media/bedroomB-5967da1f-480.webp 480w, /media/bedroomB-5967da1f-960.webp 960w, /media/bedroomB-5967da1f-1200.webp 1200w",
+    "width": 1200,
+    "height": 1600,
+    "provenance": "User photo"
+  },
+  "chairOak": {
+    "src": "/media/chairOak-1d98cf7c-1200.webp",
+    "srcset": "/media/chairOak-1d98cf7c-480.webp 480w, /media/chairOak-1d98cf7c-960.webp 960w, /media/chairOak-1d98cf7c-1200.webp 1200w",
+    "width": 1200,
+    "height": 1200,
+    "provenance": "OAK.pdf page 39, AC 1002"
+  },
+  "chairGreen": {
+    "src": "/media/chairGreen-df18ba31-1200.webp",
+    "srcset": "/media/chairGreen-df18ba31-480.webp 480w, /media/chairGreen-df18ba31-960.webp 960w, /media/chairGreen-df18ba31-1200.webp 1200w",
+    "width": 1200,
+    "height": 1200,
+    "provenance": "OAK.pdf page 39, AC 1005"
+  },
+  "sofa": {
+    "src": "/media/sofa-8c2bca6c-735.webp",
+    "srcset": "/media/sofa-8c2bca6c-480.webp 480w, /media/sofa-8c2bca6c-735.webp 735w",
+    "width": 735,
+    "height": 484,
+    "provenance": "OAK.pdf page 17, SE 1004"
+  },
+  "bed": {
+    "src": "/media/bed-6f7d7276-642.webp",
+    "srcset": "/media/bed-6f7d7276-480.webp 480w, /media/bed-6f7d7276-642.webp 642w",
+    "width": 642,
+    "height": 360,
+    "provenance": "OAK.pdf page 5, BD 1009"
+  },
+  "dining": {
+    "src": "/media/dining-fc3ca328-1200.webp",
+    "srcset": "/media/dining-fc3ca328-480.webp 480w, /media/dining-fc3ca328-960.webp 960w, /media/dining-fc3ca328-1200.webp 1200w",
+    "width": 1200,
+    "height": 894,
+    "provenance": "OAK.pdf page 51; original embedded image Im420"
+  },
+  "centerTable": {
+    "src": "/media/centerTable-716ab892-1200.webp",
+    "srcset": "/media/centerTable-716ab892-480.webp 480w, /media/centerTable-716ab892-960.webp 960w, /media/centerTable-716ab892-1200.webp 1200w",
+    "width": 1200,
+    "height": 1200,
+    "provenance": "OAK.pdf page 73; original embedded image Im606"
+  },
+  "kitchen": {
+    "src": "/media/kitchen-034017d1-1280.webp",
+    "srcset": "/media/kitchen-034017d1-480.webp 480w, /media/kitchen-034017d1-960.webp 960w, /media/kitchen-034017d1-1280.webp 1280w",
+    "width": 1280,
+    "height": 853,
+    "provenance": "JAROI.pdf page 17"
+  },
+  "wardrobe": {
+    "src": "/media/wardrobe-a647b376-768.webp",
+    "srcset": "/media/wardrobe-a647b376-480.webp 480w, /media/wardrobe-a647b376-768.webp 768w",
+    "width": 768,
+    "height": 1024,
+    "provenance": "JAROI.pdf page 24"
+  },
+  "vanity": {
+    "src": "/media/vanity-95b6668f-1024.webp",
+    "srcset": "/media/vanity-95b6668f-480.webp 480w, /media/vanity-95b6668f-960.webp 960w, /media/vanity-95b6668f-1024.webp 1024w",
+    "width": 1024,
+    "height": 768,
+    "provenance": "JAROI.pdf page 35"
+  },
+  "door": {
+    "src": "/media/door-25c24d5d-368.webp",
+    "srcset": "/media/door-25c24d5d-368.webp 368w",
+    "width": 368,
+    "height": 685,
+    "provenance": "JAROI.pdf page 44"
+  },
+  "bd1001": {
+    "src": "/media/bd1001-e545db30-735.webp",
+    "srcset": "/media/bd1001-e545db30-480.webp 480w, /media/bd1001-e545db30-735.webp 735w",
+    "width": 735,
+    "height": 490,
+    "provenance": "OAK.pdf page 5, BD 1001, embedded image Im41"
+  },
+  "bd1004": {
+    "src": "/media/bd1004-65a48f2b-736.webp",
+    "srcset": "/media/bd1004-65a48f2b-480.webp 480w, /media/bd1004-65a48f2b-736.webp 736w",
+    "width": 736,
+    "height": 736,
+    "provenance": "OAK.pdf page 5, BD 1004, embedded image Im39"
+  },
+  "bd1007": {
+    "src": "/media/bd1007-63378f2f-1200.webp",
+    "srcset": "/media/bd1007-63378f2f-480.webp 480w, /media/bd1007-63378f2f-900.webp 900w, /media/bd1007-63378f2f-1200.webp 1200w",
+    "width": 1200,
+    "height": 1200,
+    "provenance": "OAK.pdf page 5, BD 1007, embedded image Im38"
+  },
+  "bd1002": {
+    "src": "/media/bd1002-4af7c147-1000.webp",
+    "srcset": "/media/bd1002-4af7c147-480.webp 480w, /media/bd1002-4af7c147-900.webp 900w, /media/bd1002-4af7c147-1000.webp 1000w",
+    "width": 1000,
+    "height": 1000,
+    "provenance": "OAK.pdf page 5, BD 1002, embedded image Im42"
+  },
+  "bd1005": {
+    "src": "/media/bd1005-5a6ef00c-1200.webp",
+    "srcset": "/media/bd1005-5a6ef00c-480.webp 480w, /media/bd1005-5a6ef00c-900.webp 900w, /media/bd1005-5a6ef00c-1200.webp 1200w",
+    "width": 1200,
+    "height": 1200,
+    "provenance": "OAK.pdf page 5, BD 1005, embedded image Im34"
+  },
+  "bd1008": {
+    "src": "/media/bd1008-3e14a14a-627.webp",
+    "srcset": "/media/bd1008-3e14a14a-480.webp 480w, /media/bd1008-3e14a14a-627.webp 627w",
+    "width": 627,
+    "height": 887,
+    "provenance": "OAK.pdf page 5, BD 1008, embedded image Im35"
+  },
+  "bd1003": {
+    "src": "/media/bd1003-32d550b2-1200.webp",
+    "srcset": "/media/bd1003-32d550b2-480.webp 480w, /media/bd1003-32d550b2-900.webp 900w, /media/bd1003-32d550b2-1200.webp 1200w",
+    "width": 1200,
+    "height": 1350,
+    "provenance": "OAK.pdf page 5, BD 1003, embedded image Im40"
+  },
+  "bd1006": {
+    "src": "/media/bd1006-76657c8c-735.webp",
+    "srcset": "/media/bd1006-76657c8c-480.webp 480w, /media/bd1006-76657c8c-735.webp 735w",
+    "width": 735,
+    "height": 490,
+    "provenance": "OAK.pdf page 5, BD 1006, embedded image Im37"
+  },
+  "bd1009": {
+    "src": "/media/bd1009-d113e98d-642.webp",
+    "srcset": "/media/bd1009-d113e98d-480.webp 480w, /media/bd1009-d113e98d-642.webp 642w",
+    "width": 642,
+    "height": 360,
+    "provenance": "OAK.pdf page 5, BD 1009, embedded image Im36"
+  },
+  "bd1010": {
+    "src": "/media/bd1010-cacc348d-500.webp",
+    "srcset": "/media/bd1010-cacc348d-480.webp 480w, /media/bd1010-cacc348d-500.webp 500w",
+    "width": 500,
+    "height": 500,
+    "provenance": "OAK.pdf page 6, BD 1010, embedded image Im51"
+  },
+  "bd1013": {
+    "src": "/media/bd1013-c96d5cca-592.webp",
+    "srcset": "/media/bd1013-c96d5cca-479.webp 479w, /media/bd1013-c96d5cca-592.webp 592w",
+    "width": 592,
+    "height": 394,
+    "provenance": "OAK.pdf page 6, BD 1013, embedded image Im48"
+  },
+  "bd1016": {
+    "src": "/media/bd1016-965b6a03-1200.webp",
+    "srcset": "/media/bd1016-965b6a03-480.webp 480w, /media/bd1016-965b6a03-900.webp 900w, /media/bd1016-965b6a03-1200.webp 1200w",
+    "width": 1200,
+    "height": 1200,
+    "provenance": "OAK.pdf page 6, BD 1016, embedded image Im46"
+  },
+  "bd1011": {
+    "src": "/media/bd1011-ca704663-589.webp",
+    "srcset": "/media/bd1011-ca704663-480.webp 480w, /media/bd1011-ca704663-589.webp 589w",
+    "width": 589,
+    "height": 589,
+    "provenance": "OAK.pdf page 6, BD 1011, embedded image Im52"
+  },
+  "bd1014": {
+    "src": "/media/bd1014-81a86967-1000.webp",
+    "srcset": "/media/bd1014-81a86967-480.webp 480w, /media/bd1014-81a86967-900.webp 900w, /media/bd1014-81a86967-1000.webp 1000w",
+    "width": 1000,
+    "height": 1500,
+    "provenance": "OAK.pdf page 6, BD 1014, embedded image Im49"
+  },
+  "bd1017": {
+    "src": "/media/bd1017-ffe5925d-585.webp",
+    "srcset": "/media/bd1017-ffe5925d-480.webp 480w, /media/bd1017-ffe5925d-585.webp 585w",
+    "width": 585,
+    "height": 715,
+    "provenance": "OAK.pdf page 6, BD 1017, embedded image Im45"
+  },
+  "bd1012": {
+    "src": "/media/bd1012-3d13407c-736.webp",
+    "srcset": "/media/bd1012-3d13407c-480.webp 480w, /media/bd1012-3d13407c-736.webp 736w",
+    "width": 736,
+    "height": 981,
+    "provenance": "OAK.pdf page 6, BD 1012, embedded image Im50"
+  },
+  "bd1015": {
+    "src": "/media/bd1015-862d2fc1-736.webp",
+    "srcset": "/media/bd1015-862d2fc1-480.webp 480w, /media/bd1015-862d2fc1-736.webp 736w",
+    "width": 736,
+    "height": 511,
+    "provenance": "OAK.pdf page 6, BD 1015, embedded image Im44"
+  },
+  "bd1018": {
+    "src": "/media/bd1018-ac5d343d-1068.webp",
+    "srcset": "/media/bd1018-ac5d343d-480.webp 480w, /media/bd1018-ac5d343d-900.webp 900w, /media/bd1018-ac5d343d-1068.webp 1068w",
+    "width": 1068,
+    "height": 668,
+    "provenance": "OAK.pdf page 6, BD 1018, embedded image Im47"
+  },
+  "se1001": {
+    "src": "/media/se1001-c1b5dc37-735.webp",
+    "srcset": "/media/se1001-c1b5dc37-480.webp 480w, /media/se1001-c1b5dc37-735.webp 735w",
+    "width": 735,
+    "height": 490,
+    "provenance": "OAK.pdf page 17, SE 1001, embedded image Im144"
+  },
+  "se1004": {
+    "src": "/media/se1004-5ca80a76-735.webp",
+    "srcset": "/media/se1004-5ca80a76-480.webp 480w, /media/se1004-5ca80a76-735.webp 735w",
+    "width": 735,
+    "height": 484,
+    "provenance": "OAK.pdf page 17, SE 1004, embedded image Im141"
+  },
+  "se1007": {
+    "src": "/media/se1007-476233dc-840.webp",
+    "srcset": "/media/se1007-476233dc-480.webp 480w, /media/se1007-476233dc-840.webp 840w",
+    "width": 840,
+    "height": 630,
+    "provenance": "OAK.pdf page 17, SE 1007, embedded image Im140"
+  },
+  "se1002": {
+    "src": "/media/se1002-fbe81640-1200.webp",
+    "srcset": "/media/se1002-fbe81640-479.webp 479w, /media/se1002-fbe81640-900.webp 900w, /media/se1002-fbe81640-1200.webp 1200w",
+    "width": 1200,
+    "height": 461,
+    "provenance": "OAK.pdf page 17, SE 1002, embedded image Im138"
+  },
+  "se1005": {
+    "src": "/media/se1005-5688f7f0-508.webp",
+    "srcset": "/media/se1005-5688f7f0-480.webp 480w, /media/se1005-5688f7f0-508.webp 508w",
+    "width": 508,
+    "height": 508,
+    "provenance": "OAK.pdf page 17, SE 1005, embedded image Im136"
+  },
+  "se1003": {
+    "src": "/media/se1003-7e0b82c0-1200.webp",
+    "srcset": "/media/se1003-7e0b82c0-480.webp 480w, /media/se1003-7e0b82c0-900.webp 900w, /media/se1003-7e0b82c0-1200.webp 1200w",
+    "width": 1200,
+    "height": 1200,
+    "provenance": "OAK.pdf page 17, SE 1003, embedded image Im142"
+  },
+  "se1006": {
+    "src": "/media/se1006-fef21d1a-736.webp",
+    "srcset": "/media/se1006-fef21d1a-480.webp 480w, /media/se1006-fef21d1a-736.webp 736w",
+    "width": 736,
+    "height": 520,
+    "provenance": "OAK.pdf page 17, SE 1006, embedded image Im143"
+  },
+  "se1009": {
+    "src": "/media/se1009-74a3a2af-734.webp",
+    "srcset": "/media/se1009-74a3a2af-480.webp 480w, /media/se1009-74a3a2af-734.webp 734w",
+    "width": 734,
+    "height": 550,
+    "provenance": "OAK.pdf page 17, SE 1009, embedded image Im139"
+  },
+  "se1010": {
+    "src": "/media/se1010-6f0bbfe4-736.webp",
+    "srcset": "/media/se1010-6f0bbfe4-480.webp 480w, /media/se1010-6f0bbfe4-736.webp 736w",
+    "width": 736,
+    "height": 736,
+    "provenance": "OAK.pdf page 18, SE 1010, embedded image Im151"
+  },
+  "se1013": {
+    "src": "/media/se1013-317baddb-563.webp",
+    "srcset": "/media/se1013-317baddb-480.webp 480w, /media/se1013-317baddb-563.webp 563w",
+    "width": 563,
+    "height": 641,
+    "provenance": "OAK.pdf page 18, SE 1013, embedded image Im148"
+  },
+  "se1016": {
+    "src": "/media/se1016-03b5858a-1000.webp",
+    "srcset": "/media/se1016-03b5858a-479.webp 479w, /media/se1016-03b5858a-900.webp 900w, /media/se1016-03b5858a-1000.webp 1000w",
+    "width": 1000,
+    "height": 751,
+    "provenance": "OAK.pdf page 18, SE 1016, embedded image Im147"
+  },
+  "se1011": {
+    "src": "/media/se1011-a9c80660-1200.webp",
+    "srcset": "/media/se1011-a9c80660-480.webp 480w, /media/se1011-a9c80660-900.webp 900w, /media/se1011-a9c80660-1200.webp 1200w",
+    "width": 1200,
+    "height": 1051,
+    "provenance": "OAK.pdf page 18, SE 1011, embedded image Im150"
+  },
+  "se1014": {
+    "src": "/media/se1014-72e47dfe-1199.webp",
+    "srcset": "/media/se1014-72e47dfe-480.webp 480w, /media/se1014-72e47dfe-900.webp 900w, /media/se1014-72e47dfe-1199.webp 1199w",
+    "width": 1199,
+    "height": 799,
+    "provenance": "OAK.pdf page 18, SE 1014, embedded image Im145"
+  },
+  "se1017": {
+    "src": "/media/se1017-1408b6e2-564.webp",
+    "srcset": "/media/se1017-1408b6e2-480.webp 480w, /media/se1017-1408b6e2-564.webp 564w",
+    "width": 564,
+    "height": 564,
+    "provenance": "OAK.pdf page 18, SE 1017, embedded image Im146"
+  },
+  "se1012": {
+    "src": "/media/se1012-30811735-736.webp",
+    "srcset": "/media/se1012-30811735-480.webp 480w, /media/se1012-30811735-736.webp 736w",
+    "width": 736,
+    "height": 736,
+    "provenance": "OAK.pdf page 18, SE 1012, embedded image Im152"
+  },
+  "se1015": {
+    "src": "/media/se1015-11c98017-735.webp",
+    "srcset": "/media/se1015-11c98017-480.webp 480w, /media/se1015-11c98017-735.webp 735w",
+    "width": 735,
+    "height": 491,
+    "provenance": "OAK.pdf page 18, SE 1015, embedded image Im149"
+  },
+  "se1018": {
+    "src": "/media/se1018-bee3efe0-736.webp",
+    "srcset": "/media/se1018-bee3efe0-480.webp 480w, /media/se1018-bee3efe0-736.webp 736w",
+    "width": 736,
+    "height": 736,
+    "provenance": "OAK.pdf page 18, SE 1018, embedded image Im153"
+  },
+  "ac1001": {
+    "src": "/media/ac1001-12ebd297-1200.webp",
+    "srcset": "/media/ac1001-12ebd297-480.webp 480w, /media/ac1001-12ebd297-900.webp 900w, /media/ac1001-12ebd297-1200.webp 1200w",
+    "width": 1200,
+    "height": 1200,
+    "provenance": "OAK.pdf page 39, AC 1001, embedded image Im326"
+  },
+  "ac1004": {
+    "src": "/media/ac1004-1c8cf1c9-736.webp",
+    "srcset": "/media/ac1004-1c8cf1c9-480.webp 480w, /media/ac1004-1c8cf1c9-736.webp 736w",
+    "width": 736,
+    "height": 736,
+    "provenance": "OAK.pdf page 39, AC 1004, embedded image Im320"
+  },
+  "ac1007": {
+    "src": "/media/ac1007-3d743ffd-800.webp",
+    "srcset": "/media/ac1007-3d743ffd-480.webp 480w, /media/ac1007-3d743ffd-800.webp 800w",
+    "width": 800,
+    "height": 800,
+    "provenance": "OAK.pdf page 39, AC 1007, embedded image Im321"
+  },
+  "ac1002": {
+    "src": "/media/ac1002-a332482b-1200.webp",
+    "srcset": "/media/ac1002-a332482b-480.webp 480w, /media/ac1002-a332482b-900.webp 900w, /media/ac1002-a332482b-1200.webp 1200w",
+    "width": 1200,
+    "height": 1200,
+    "provenance": "OAK.pdf page 39, AC 1002, embedded image Im325"
+  },
+  "ac1005": {
+    "src": "/media/ac1005-db2ba3e0-1200.webp",
+    "srcset": "/media/ac1005-db2ba3e0-480.webp 480w, /media/ac1005-db2ba3e0-900.webp 900w, /media/ac1005-db2ba3e0-1200.webp 1200w",
+    "width": 1200,
+    "height": 1200,
+    "provenance": "OAK.pdf page 39, AC 1005, embedded image Im319"
+  },
+  "ac1008": {
+    "src": "/media/ac1008-6f005996-736.webp",
+    "srcset": "/media/ac1008-6f005996-480.webp 480w, /media/ac1008-6f005996-736.webp 736w",
+    "width": 736,
+    "height": 736,
+    "provenance": "OAK.pdf page 39, AC 1008, embedded image Im322"
+  },
+  "ac1003": {
+    "src": "/media/ac1003-2a9edcfc-1200.webp",
+    "srcset": "/media/ac1003-2a9edcfc-480.webp 480w, /media/ac1003-2a9edcfc-900.webp 900w, /media/ac1003-2a9edcfc-1200.webp 1200w",
+    "width": 1200,
+    "height": 900,
+    "provenance": "OAK.pdf page 39, AC 1003, embedded image Im324"
+  },
+  "ac1006": {
+    "src": "/media/ac1006-a469e346-1200.webp",
+    "srcset": "/media/ac1006-a469e346-480.webp 480w, /media/ac1006-a469e346-900.webp 900w, /media/ac1006-a469e346-1200.webp 1200w",
+    "width": 1200,
+    "height": 1200,
+    "provenance": "OAK.pdf page 39, AC 1006, embedded image Im327"
+  },
+  "ac1009": {
+    "src": "/media/ac1009-9299ddfe-736.webp",
+    "srcset": "/media/ac1009-9299ddfe-480.webp 480w, /media/ac1009-9299ddfe-736.webp 736w",
+    "width": 736,
+    "height": 831,
+    "provenance": "OAK.pdf page 39, AC 1009, embedded image Im323"
+  },
+  "ac1010": {
+    "src": "/media/ac1010-8f831e37-736.webp",
+    "srcset": "/media/ac1010-8f831e37-480.webp 480w, /media/ac1010-8f831e37-736.webp 736w",
+    "width": 736,
+    "height": 491,
+    "provenance": "OAK.pdf page 40, AC 1010, embedded image Im336"
+  },
+  "ac1013": {
+    "src": "/media/ac1013-84fbc077-1200.webp",
+    "srcset": "/media/ac1013-84fbc077-480.webp 480w, /media/ac1013-84fbc077-900.webp 900w, /media/ac1013-84fbc077-1200.webp 1200w",
+    "width": 1200,
+    "height": 1206,
+    "provenance": "OAK.pdf page 40, AC 1013, embedded image Im332"
+  },
+  "ac1016": {
+    "src": "/media/ac1016-b4a682ec-1200.webp",
+    "srcset": "/media/ac1016-b4a682ec-480.webp 480w, /media/ac1016-b4a682ec-900.webp 900w, /media/ac1016-b4a682ec-1200.webp 1200w",
+    "width": 1200,
+    "height": 1592,
+    "provenance": "OAK.pdf page 40, AC 1016, embedded image Im331"
+  },
+  "ac1011": {
+    "src": "/media/ac1011-9ab97507-1000.webp",
+    "srcset": "/media/ac1011-9ab97507-480.webp 480w, /media/ac1011-9ab97507-900.webp 900w, /media/ac1011-9ab97507-1000.webp 1000w",
+    "width": 1000,
+    "height": 1000,
+    "provenance": "OAK.pdf page 40, AC 1011, embedded image Im335"
+  },
+  "ac1014": {
+    "src": "/media/ac1014-4a4c9923-800.webp",
+    "srcset": "/media/ac1014-4a4c9923-480.webp 480w, /media/ac1014-4a4c9923-800.webp 800w",
+    "width": 800,
+    "height": 800,
+    "provenance": "OAK.pdf page 40, AC 1014, embedded image Im334"
+  },
+  "ac1012": {
+    "src": "/media/ac1012-d4f860dc-1200.webp",
+    "srcset": "/media/ac1012-d4f860dc-479.webp 479w, /media/ac1012-d4f860dc-900.webp 900w, /media/ac1012-d4f860dc-1200.webp 1200w",
+    "width": 1200,
+    "height": 746,
+    "provenance": "OAK.pdf page 40, AC 1012, embedded image Im333"
+  },
+  "ac1015": {
+    "src": "/media/ac1015-bc8023cc-960.webp",
+    "srcset": "/media/ac1015-bc8023cc-480.webp 480w, /media/ac1015-bc8023cc-900.webp 900w, /media/ac1015-bc8023cc-960.webp 960w",
+    "width": 960,
+    "height": 848,
+    "provenance": "OAK.pdf page 40, AC 1015, embedded image Im329"
+  },
+  "ac1018": {
+    "src": "/media/ac1018-933da7b0-400.webp",
+    "srcset": "/media/ac1018-933da7b0-400.webp 400w",
+    "width": 400,
+    "height": 400,
+    "provenance": "OAK.pdf page 40, AC 1018, embedded image Im330"
+  },
+  "dn1001": {
+    "src": "/media/dn1001-6b034395-960.webp",
+    "srcset": "/media/dn1001-6b034395-480.webp 480w, /media/dn1001-6b034395-900.webp 900w, /media/dn1001-6b034395-960.webp 960w",
+    "width": 960,
+    "height": 848,
+    "provenance": "OAK.pdf page 51, DN 1001, embedded image Im427"
+  },
+  "dn1004": {
+    "src": "/media/dn1004-6e43d23d-1200.webp",
+    "srcset": "/media/dn1004-6e43d23d-480.webp 480w, /media/dn1004-6e43d23d-899.webp 899w, /media/dn1004-6e43d23d-1200.webp 1200w",
+    "width": 1200,
+    "height": 894,
+    "provenance": "OAK.pdf page 51, DN 1004, embedded image Im420"
+  },
+  "dn1002": {
+    "src": "/media/dn1002-bdad9fbd-736.webp",
+    "srcset": "/media/dn1002-bdad9fbd-480.webp 480w, /media/dn1002-bdad9fbd-736.webp 736w",
+    "width": 736,
+    "height": 736,
+    "provenance": "OAK.pdf page 51, DN 1002, embedded image Im426"
+  },
+  "dn1005": {
+    "src": "/media/dn1005-50fbff0f-775.webp",
+    "srcset": "/media/dn1005-50fbff0f-480.webp 480w, /media/dn1005-50fbff0f-775.webp 775w",
+    "width": 775,
+    "height": 775,
+    "provenance": "OAK.pdf page 51, DN 1005, embedded image Im419"
+  },
+  "dn1008": {
+    "src": "/media/dn1008-bcec7952-1200.webp",
+    "srcset": "/media/dn1008-bcec7952-480.webp 480w, /media/dn1008-bcec7952-900.webp 900w, /media/dn1008-bcec7952-1200.webp 1200w",
+    "width": 1200,
+    "height": 900,
+    "provenance": "OAK.pdf page 51, DN 1008, embedded image Im422"
+  },
+  "dn1003": {
+    "src": "/media/dn1003-c951964c-432.webp",
+    "srcset": "/media/dn1003-c951964c-432.webp 432w",
+    "width": 432,
+    "height": 577,
+    "provenance": "OAK.pdf page 51, DN 1003, embedded image Im425"
+  },
+  "dn1006": {
+    "src": "/media/dn1006-3deb952a-480.webp",
+    "srcset": "/media/dn1006-3deb952a-480.webp 480w",
+    "width": 480,
+    "height": 295,
+    "provenance": "OAK.pdf page 51, DN 1006, embedded image Im421"
+  },
+  "dn1009": {
+    "src": "/media/dn1009-f13a7c28-560.webp",
+    "srcset": "/media/dn1009-f13a7c28-480.webp 480w, /media/dn1009-f13a7c28-560.webp 560w",
+    "width": 560,
+    "height": 479,
+    "provenance": "OAK.pdf page 51, DN 1009, embedded image Im424"
+  },
+  "cr1001": {
+    "src": "/media/cr1001-5cb863cf-926.webp",
+    "srcset": "/media/cr1001-5cb863cf-480.webp 480w, /media/cr1001-5cb863cf-900.webp 900w, /media/cr1001-5cb863cf-926.webp 926w",
+    "width": 926,
+    "height": 1178,
+    "provenance": "OAK.pdf page 97, CR 1001, embedded image Im812"
+  },
+  "cr1004": {
+    "src": "/media/cr1004-fb35a7e8-1200.webp",
+    "srcset": "/media/cr1004-fb35a7e8-480.webp 480w, /media/cr1004-fb35a7e8-900.webp 900w, /media/cr1004-fb35a7e8-1200.webp 1200w",
+    "width": 1200,
+    "height": 1325,
+    "provenance": "OAK.pdf page 97, CR 1004, embedded image Im807"
+  },
+  "cr1007": {
+    "src": "/media/cr1007-c0f21940-736.webp",
+    "srcset": "/media/cr1007-c0f21940-480.webp 480w, /media/cr1007-c0f21940-736.webp 736w",
+    "width": 736,
+    "height": 736,
+    "provenance": "OAK.pdf page 97, CR 1007, embedded image Im808"
+  },
+  "cr1002": {
+    "src": "/media/cr1002-61cff4d5-564.webp",
+    "srcset": "/media/cr1002-61cff4d5-480.webp 480w, /media/cr1002-61cff4d5-564.webp 564w",
+    "width": 564,
+    "height": 564,
+    "provenance": "OAK.pdf page 97, CR 1002, embedded image Im811"
+  },
+  "cr1005": {
+    "src": "/media/cr1005-fc9b363f-1200.webp",
+    "srcset": "/media/cr1005-fc9b363f-480.webp 480w, /media/cr1005-fc9b363f-900.webp 900w, /media/cr1005-fc9b363f-1200.webp 1200w",
+    "width": 1200,
+    "height": 1200,
+    "provenance": "OAK.pdf page 97, CR 1005, embedded image Im804"
+  },
+  "cr1008": {
+    "src": "/media/cr1008-0c687750-400.webp",
+    "srcset": "/media/cr1008-0c687750-400.webp 400w",
+    "width": 400,
+    "height": 412,
+    "provenance": "OAK.pdf page 97, CR 1008, embedded image Im805"
+  },
+  "cr1003": {
+    "src": "/media/cr1003-e047d9c8-458.webp",
+    "srcset": "/media/cr1003-e047d9c8-458.webp 458w",
+    "width": 458,
+    "height": 520,
+    "provenance": "OAK.pdf page 97, CR 1003, embedded image Im810"
+  },
+  "cr1006": {
+    "src": "/media/cr1006-892cb5b0-736.webp",
+    "srcset": "/media/cr1006-892cb5b0-480.webp 480w, /media/cr1006-892cb5b0-736.webp 736w",
+    "width": 736,
+    "height": 736,
+    "provenance": "OAK.pdf page 97, CR 1006, embedded image Im806"
+  },
+  "cr1009": {
+    "src": "/media/cr1009-464cf881-735.webp",
+    "srcset": "/media/cr1009-464cf881-480.webp 480w, /media/cr1009-464cf881-735.webp 735w",
+    "width": 735,
+    "height": 899,
+    "provenance": "OAK.pdf page 97, CR 1009, embedded image Im809"
+  },
+  "cn1004": {
+    "src": "/media/cn1004-00784899-1200.webp",
+    "srcset": "/media/cn1004-00784899-480.webp 480w, /media/cn1004-00784899-900.webp 900w, /media/cn1004-00784899-1200.webp 1200w",
+    "width": 1200,
+    "height": 1200,
+    "provenance": "OAK.pdf page 73, CN 1004, embedded image Im607"
+  },
+  "cn1007": {
+    "src": "/media/cn1007-14754519-800.webp",
+    "srcset": "/media/cn1007-14754519-480.webp 480w, /media/cn1007-14754519-800.webp 800w",
+    "width": 800,
+    "height": 800,
+    "provenance": "OAK.pdf page 73, CN 1007, embedded image Im608"
+  },
+  "cn1008": {
+    "src": "/media/cn1008-e07a66ec-876.webp",
+    "srcset": "/media/cn1008-e07a66ec-480.webp 480w, /media/cn1008-e07a66ec-876.webp 876w",
+    "width": 876,
+    "height": 876,
+    "provenance": "OAK.pdf page 73, CN 1008, embedded image Im609"
+  },
+  "cn1003": {
+    "src": "/media/cn1003-f00a0986-1200.webp",
+    "srcset": "/media/cn1003-f00a0986-480.webp 480w, /media/cn1003-f00a0986-900.webp 900w, /media/cn1003-f00a0986-1200.webp 1200w",
+    "width": 1200,
+    "height": 1200,
+    "provenance": "OAK.pdf page 73, CN 1003, embedded image Im606"
+  },
+  "cn1006": {
+    "src": "/media/cn1006-f29f16e6-920.webp",
+    "srcset": "/media/cn1006-f29f16e6-480.webp 480w, /media/cn1006-f29f16e6-900.webp 900w, /media/cn1006-f29f16e6-920.webp 920w",
+    "width": 920,
+    "height": 920,
+    "provenance": "OAK.pdf page 73, CN 1006, embedded image Im605"
+  },
+  "cn1009": {
+    "src": "/media/cn1009-38af7acb-640.webp",
+    "srcset": "/media/cn1009-38af7acb-480.webp 480w, /media/cn1009-38af7acb-640.webp 640w",
+    "width": 640,
+    "height": 640,
+    "provenance": "OAK.pdf page 73, CN 1009, embedded image Im610"
+  },
+  "sd1004": {
+    "src": "/media/sd1004-aff97392-960.webp",
+    "srcset": "/media/sd1004-aff97392-479.webp 479w, /media/sd1004-aff97392-900.webp 900w, /media/sd1004-aff97392-960.webp 960w",
+    "width": 960,
+    "height": 833,
+    "provenance": "OAK.pdf page 29, SD 1004, embedded image Im239"
+  },
+  "sd1007": {
+    "src": "/media/sd1007-95567bf2-439.webp",
+    "srcset": "/media/sd1007-95567bf2-439.webp 439w",
+    "width": 439,
+    "height": 367,
+    "provenance": "OAK.pdf page 29, SD 1007, embedded image Im245"
+  },
+  "sd1002": {
+    "src": "/media/sd1002-58f01924-736.webp",
+    "srcset": "/media/sd1002-58f01924-479.webp 479w, /media/sd1002-58f01924-736.webp 736w",
+    "width": 736,
+    "height": 542,
+    "provenance": "OAK.pdf page 29, SD 1002, embedded image Im237"
+  },
+  "sd1005": {
+    "src": "/media/sd1005-fb0f12d8-746.webp",
+    "srcset": "/media/sd1005-fb0f12d8-480.webp 480w, /media/sd1005-fb0f12d8-746.webp 746w",
+    "width": 746,
+    "height": 746,
+    "provenance": "OAK.pdf page 29, SD 1005, embedded image Im243"
+  },
+  "sd1008": {
+    "src": "/media/sd1008-09c234c9-736.webp",
+    "srcset": "/media/sd1008-09c234c9-480.webp 480w, /media/sd1008-09c234c9-736.webp 736w",
+    "width": 736,
+    "height": 693,
+    "provenance": "OAK.pdf page 29, SD 1008, embedded image Im238"
+  },
+  "sd1003": {
+    "src": "/media/sd1003-5700cc8a-900.webp",
+    "srcset": "/media/sd1003-5700cc8a-480.webp 480w, /media/sd1003-5700cc8a-900.webp 900w",
+    "width": 900,
+    "height": 900,
+    "provenance": "OAK.pdf page 29, SD 1003, embedded image Im242"
+  },
+  "sd1006": {
+    "src": "/media/sd1006-5e4902da-800.webp",
+    "srcset": "/media/sd1006-5e4902da-480.webp 480w, /media/sd1006-5e4902da-800.webp 800w",
+    "width": 800,
+    "height": 800,
+    "provenance": "OAK.pdf page 29, SD 1006, embedded image Im244"
+  },
+  "sd1009": {
+    "src": "/media/sd1009-b1a987c5-735.webp",
+    "srcset": "/media/sd1009-b1a987c5-480.webp 480w, /media/sd1009-b1a987c5-735.webp 735w",
+    "width": 735,
+    "height": 608,
+    "provenance": "OAK.pdf page 29, SD 1009, embedded image Im240"
+  },
+  "ct1001": {
+    "src": "/media/ct1001-11b0d8e1-1200.webp",
+    "srcset": "/media/ct1001-11b0d8e1-480.webp 480w, /media/ct1001-11b0d8e1-900.webp 900w, /media/ct1001-11b0d8e1-1200.webp 1200w",
+    "width": 1200,
+    "height": 1200,
+    "provenance": "OAK.pdf page 61, CT 1001, embedded image Im510"
+  },
+  "ct1004": {
+    "src": "/media/ct1004-486b35b6-750.webp",
+    "srcset": "/media/ct1004-486b35b6-480.webp 480w, /media/ct1004-486b35b6-750.webp 750w",
+    "width": 750,
+    "height": 750,
+    "provenance": "OAK.pdf page 61, CT 1004, embedded image Im504"
+  },
+  "ct1007": {
+    "src": "/media/ct1007-c2d25a30-1200.webp",
+    "srcset": "/media/ct1007-c2d25a30-480.webp 480w, /media/ct1007-c2d25a30-900.webp 900w, /media/ct1007-c2d25a30-1200.webp 1200w",
+    "width": 1200,
+    "height": 795,
+    "provenance": "OAK.pdf page 61, CT 1007, embedded image Im506"
+  },
+  "ct1002": {
+    "src": "/media/ct1002-d9eafff3-1200.webp",
+    "srcset": "/media/ct1002-d9eafff3-480.webp 480w, /media/ct1002-d9eafff3-900.webp 900w, /media/ct1002-d9eafff3-1200.webp 1200w",
+    "width": 1200,
+    "height": 1025,
+    "provenance": "OAK.pdf page 61, CT 1002, embedded image Im509"
+  },
+  "ct1005": {
+    "src": "/media/ct1005-6d8a18e2-400.webp",
+    "srcset": "/media/ct1005-6d8a18e2-400.webp 400w",
+    "width": 400,
+    "height": 400,
+    "provenance": "OAK.pdf page 61, CT 1005, embedded image Im502"
+  },
+  "ct1008": {
+    "src": "/media/ct1008-5b75a39a-600.webp",
+    "srcset": "/media/ct1008-5b75a39a-480.webp 480w, /media/ct1008-5b75a39a-600.webp 600w",
+    "width": 600,
+    "height": 600,
+    "provenance": "OAK.pdf page 61, CT 1008, embedded image Im507"
+  },
+  "ct1006": {
+    "src": "/media/ct1006-d9aaff5e-583.webp",
+    "srcset": "/media/ct1006-d9aaff5e-480.webp 480w, /media/ct1006-d9aaff5e-583.webp 583w",
+    "width": 583,
+    "height": 453,
+    "provenance": "OAK.pdf page 61, CT 1006, embedded image Im503"
+  },
+  "ct1009": {
+    "src": "/media/ct1009-64c355a4-1200.webp",
+    "srcset": "/media/ct1009-64c355a4-480.webp 480w, /media/ct1009-64c355a4-900.webp 900w, /media/ct1009-64c355a4-1200.webp 1200w",
+    "width": 1200,
+    "height": 880,
+    "provenance": "OAK.pdf page 61, CT 1009, embedded image Im505"
+  },
+  "ot1001": {
+    "src": "/media/ot1001-5d8a33b1-400.webp",
+    "srcset": "/media/ot1001-5d8a33b1-400.webp 400w",
+    "width": 400,
+    "height": 400,
+    "provenance": "OAK.pdf page 85, OT 1001, embedded image Im711"
+  },
+  "ot1004": {
+    "src": "/media/ot1004-402185a8-1200.webp",
+    "srcset": "/media/ot1004-402185a8-480.webp 480w, /media/ot1004-402185a8-900.webp 900w, /media/ot1004-402185a8-1200.webp 1200w",
+    "width": 1200,
+    "height": 1563,
+    "provenance": "OAK.pdf page 85, OT 1004, embedded image Im705"
+  },
+  "ot1007": {
+    "src": "/media/ot1007-346354b2-700.webp",
+    "srcset": "/media/ot1007-346354b2-480.webp 480w, /media/ot1007-346354b2-700.webp 700w",
+    "width": 700,
+    "height": 700,
+    "provenance": "OAK.pdf page 85, OT 1007, embedded image Im707"
+  },
+  "ot1002": {
+    "src": "/media/ot1002-cf91d25d-1200.webp",
+    "srcset": "/media/ot1002-cf91d25d-480.webp 480w, /media/ot1002-cf91d25d-900.webp 900w, /media/ot1002-cf91d25d-1200.webp 1200w",
+    "width": 1200,
+    "height": 1200,
+    "provenance": "OAK.pdf page 85, OT 1002, embedded image Im710"
+  },
+  "ot1005": {
+    "src": "/media/ot1005-3a0e1a00-1200.webp",
+    "srcset": "/media/ot1005-3a0e1a00-480.webp 480w, /media/ot1005-3a0e1a00-900.webp 900w, /media/ot1005-3a0e1a00-1200.webp 1200w",
+    "width": 1200,
+    "height": 1200,
+    "provenance": "OAK.pdf page 85, OT 1005, embedded image Im703"
+  },
+  "ot1008": {
+    "src": "/media/ot1008-1bc6f5d9-960.webp",
+    "srcset": "/media/ot1008-1bc6f5d9-480.webp 480w, /media/ot1008-1bc6f5d9-900.webp 900w, /media/ot1008-1bc6f5d9-960.webp 960w",
+    "width": 960,
+    "height": 960,
+    "provenance": "OAK.pdf page 85, OT 1008, embedded image Im706"
+  },
+  "ot1003": {
+    "src": "/media/ot1003-bdd8afdf-1200.webp",
+    "srcset": "/media/ot1003-bdd8afdf-480.webp 480w, /media/ot1003-bdd8afdf-900.webp 900w, /media/ot1003-bdd8afdf-1200.webp 1200w",
+    "width": 1200,
+    "height": 1200,
+    "provenance": "OAK.pdf page 85, OT 1003, embedded image Im709"
+  },
+  "ot1006": {
+    "src": "/media/ot1006-c78a5ec3-768.webp",
+    "srcset": "/media/ot1006-c78a5ec3-480.webp 480w, /media/ot1006-c78a5ec3-768.webp 768w",
+    "width": 768,
+    "height": 768,
+    "provenance": "OAK.pdf page 85, OT 1006, embedded image Im704"
+  },
+  "ot1009": {
+    "src": "/media/ot1009-e7d4fa46-1200.webp",
+    "srcset": "/media/ot1009-e7d4fa46-480.webp 480w, /media/ot1009-e7d4fa46-900.webp 900w, /media/ot1009-e7d4fa46-1200.webp 1200w",
+    "width": 1200,
+    "height": 639,
+    "provenance": "OAK.pdf page 85, OT 1009, embedded image Im708"
+  },
+  "po1001": {
+    "src": "/media/po1001-cf3d84f2-1200.webp",
+    "srcset": "/media/po1001-cf3d84f2-480.webp 480w, /media/po1001-cf3d84f2-900.webp 900w, /media/po1001-cf3d84f2-1200.webp 1200w",
+    "width": 1200,
+    "height": 1200,
+    "provenance": "OAK.pdf page 107, PO 1001, embedded image Im895"
+  },
+  "po1004": {
+    "src": "/media/po1004-486e47d4-736.webp",
+    "srcset": "/media/po1004-486e47d4-480.webp 480w, /media/po1004-486e47d4-736.webp 736w",
+    "width": 736,
+    "height": 676,
+    "provenance": "OAK.pdf page 107, PO 1004, embedded image Im888"
+  },
+  "po1007": {
+    "src": "/media/po1007-fd452da2-750.webp",
+    "srcset": "/media/po1007-fd452da2-480.webp 480w, /media/po1007-fd452da2-750.webp 750w",
+    "width": 750,
+    "height": 856,
+    "provenance": "OAK.pdf page 107, PO 1007, embedded image Im892"
+  },
+  "po1002": {
+    "src": "/media/po1002-61b80ccb-1200.webp",
+    "srcset": "/media/po1002-61b80ccb-480.webp 480w, /media/po1002-61b80ccb-900.webp 900w, /media/po1002-61b80ccb-1200.webp 1200w",
+    "width": 1200,
+    "height": 1200,
+    "provenance": "OAK.pdf page 107, PO 1002, embedded image Im894"
+  },
+  "po1005": {
+    "src": "/media/po1005-fb8260e6-1080.webp",
+    "srcset": "/media/po1005-fb8260e6-480.webp 480w, /media/po1005-fb8260e6-900.webp 900w, /media/po1005-fb8260e6-1080.webp 1080w",
+    "width": 1080,
+    "height": 1080,
+    "provenance": "OAK.pdf page 107, PO 1005, embedded image Im887"
+  },
+  "po1008": {
+    "src": "/media/po1008-32ea7a29-662.webp",
+    "srcset": "/media/po1008-32ea7a29-480.webp 480w, /media/po1008-32ea7a29-662.webp 662w",
+    "width": 662,
+    "height": 792,
+    "provenance": "OAK.pdf page 107, PO 1008, embedded image Im890"
+  },
+  "po1003": {
+    "src": "/media/po1003-099a4916-900.webp",
+    "srcset": "/media/po1003-099a4916-480.webp 480w, /media/po1003-099a4916-900.webp 900w",
+    "width": 900,
+    "height": 900,
+    "provenance": "OAK.pdf page 107, PO 1003, embedded image Im893"
+  },
+  "po1006": {
+    "src": "/media/po1006-39ff6fa2-736.webp",
+    "srcset": "/media/po1006-39ff6fa2-480.webp 480w, /media/po1006-39ff6fa2-736.webp 736w",
+    "width": 736,
+    "height": 736,
+    "provenance": "OAK.pdf page 107, PO 1006, embedded image Im889"
+  },
+  "po1009": {
+    "src": "/media/po1009-a496927c-883.webp",
+    "srcset": "/media/po1009-a496927c-480.webp 480w, /media/po1009-a496927c-883.webp 883w",
+    "width": 883,
+    "height": 883,
+    "provenance": "OAK.pdf page 107, PO 1009, embedded image Im891"
+  },
+  "ed1001": {
+    "src": "/media/ed1001-243a4677-736.webp",
+    "srcset": "/media/ed1001-243a4677-480.webp 480w, /media/ed1001-243a4677-736.webp 736w",
+    "width": 736,
+    "height": 788,
+    "provenance": "OAK.pdf page 114, ED 1001, embedded image Im949"
+  },
+  "ed1004": {
+    "src": "/media/ed1004-aeb1c802-671.webp",
+    "srcset": "/media/ed1004-aeb1c802-480.webp 480w, /media/ed1004-aeb1c802-671.webp 671w",
+    "width": 671,
+    "height": 1000,
+    "provenance": "OAK.pdf page 114, ED 1004, embedded image Im946"
+  },
+  "ed1007": {
+    "src": "/media/ed1007-9e159415-1200.webp",
+    "srcset": "/media/ed1007-9e159415-480.webp 480w, /media/ed1007-9e159415-900.webp 900w, /media/ed1007-9e159415-1200.webp 1200w",
+    "width": 1200,
+    "height": 1187,
+    "provenance": "OAK.pdf page 114, ED 1007, embedded image Im943"
+  },
+  "ed1002": {
+    "src": "/media/ed1002-99564e2b-650.webp",
+    "srcset": "/media/ed1002-99564e2b-480.webp 480w, /media/ed1002-99564e2b-650.webp 650w",
+    "width": 650,
+    "height": 650,
+    "provenance": "OAK.pdf page 114, ED 1002, embedded image Im948"
+  },
+  "ed1005": {
+    "src": "/media/ed1005-0041e6fd-736.webp",
+    "srcset": "/media/ed1005-0041e6fd-480.webp 480w, /media/ed1005-0041e6fd-736.webp 736w",
+    "width": 736,
+    "height": 736,
+    "provenance": "OAK.pdf page 114, ED 1005, embedded image Im941"
+  },
+  "ed1008": {
+    "src": "/media/ed1008-a57e6852-564.webp",
+    "srcset": "/media/ed1008-a57e6852-480.webp 480w, /media/ed1008-a57e6852-564.webp 564w",
+    "width": 564,
+    "height": 846,
+    "provenance": "OAK.pdf page 114, ED 1008, embedded image Im944"
+  },
+  "ed1003": {
+    "src": "/media/ed1003-ffa88358-1200.webp",
+    "srcset": "/media/ed1003-ffa88358-480.webp 480w, /media/ed1003-ffa88358-900.webp 900w, /media/ed1003-ffa88358-1200.webp 1200w",
+    "width": 1200,
+    "height": 1200,
+    "provenance": "OAK.pdf page 114, ED 1003, embedded image Im947"
+  },
+  "ed1006": {
+    "src": "/media/ed1006-abd54046-600.webp",
+    "srcset": "/media/ed1006-abd54046-480.webp 480w, /media/ed1006-abd54046-600.webp 600w",
+    "width": 600,
+    "height": 600,
+    "provenance": "OAK.pdf page 114, ED 1006, embedded image Im942"
+  },
+  "ed1009": {
+    "src": "/media/ed1009-d7e5706f-736.webp",
+    "srcset": "/media/ed1009-d7e5706f-480.webp 480w, /media/ed1009-d7e5706f-736.webp 736w",
+    "width": 736,
+    "height": 736,
+    "provenance": "OAK.pdf page 114, ED 1009, embedded image Im945"
+  },
+  "kitchens1401": {
+    "src": "/media/kitchens1401-2c80e08e-1199.webp",
+    "srcset": "/media/kitchens1401-2c80e08e-480.webp 480w, /media/kitchens1401-2c80e08e-900.webp 900w, /media/kitchens1401-2c80e08e-1199.webp 1199w",
+    "width": 1215,
+    "height": 862,
+    "provenance": "JAROI.pdf page 14, embedded image Image187.jpg"
+  },
+  "kitchens1601": {
+    "src": "/media/kitchens1601-1bed54ee-1200.webp",
+    "srcset": "/media/kitchens1601-1bed54ee-480.webp 480w, /media/kitchens1601-1bed54ee-900.webp 900w, /media/kitchens1601-1bed54ee-1200.webp 1200w",
+    "width": 1280,
+    "height": 960,
+    "provenance": "JAROI.pdf page 16, embedded image Image198.jpg"
+  },
+  "kitchens1602": {
+    "src": "/media/kitchens1602-69e4f0b2-1200.webp",
+    "srcset": "/media/kitchens1602-69e4f0b2-480.webp 480w, /media/kitchens1602-69e4f0b2-899.webp 899w, /media/kitchens1602-69e4f0b2-1200.webp 1200w",
+    "width": 1237,
+    "height": 641,
+    "provenance": "JAROI.pdf page 16, embedded image Image199.jpg"
+  },
+  "kitchens1801": {
+    "src": "/media/kitchens1801-10c385cf-1200.webp",
+    "srcset": "/media/kitchens1801-10c385cf-480.webp 480w, /media/kitchens1801-10c385cf-900.webp 900w, /media/kitchens1801-10c385cf-1200.webp 1200w",
+    "width": 1280,
+    "height": 960,
+    "provenance": "JAROI.pdf page 18, embedded image Image206.jpg"
+  },
+  "kitchens1901": {
+    "src": "/media/kitchens1901-34443203-1200.webp",
+    "srcset": "/media/kitchens1901-34443203-480.webp 480w, /media/kitchens1901-34443203-900.webp 900w, /media/kitchens1901-34443203-1200.webp 1200w",
+    "width": 1280,
+    "height": 853,
+    "provenance": "JAROI.pdf page 19, embedded image Image210.jpg"
+  },
+  "kitchens1902": {
+    "src": "/media/kitchens1902-20e7bfbf-1024.webp",
+    "srcset": "/media/kitchens1902-20e7bfbf-480.webp 480w, /media/kitchens1902-20e7bfbf-900.webp 900w, /media/kitchens1902-20e7bfbf-1024.webp 1024w",
+    "width": 1024,
+    "height": 768,
+    "provenance": "JAROI.pdf page 19, embedded image Image211.jpg"
+  },
+  "wardrobes2202": {
+    "src": "/media/wardrobes2202-4efed0d8-596.webp",
+    "srcset": "/media/wardrobes2202-4efed0d8-480.webp 480w, /media/wardrobes2202-4efed0d8-596.webp 596w",
+    "width": 596,
+    "height": 827,
+    "provenance": "JAROI.pdf page 22, embedded image Image226.jpg"
+  },
+  "wardrobes2203": {
+    "src": "/media/wardrobes2203-d1881427-768.webp",
+    "srcset": "/media/wardrobes2203-d1881427-480.webp 480w, /media/wardrobes2203-d1881427-768.webp 768w",
+    "width": 768,
+    "height": 1024,
+    "provenance": "JAROI.pdf page 22, embedded image Image227.jpg"
+  },
+  "wardrobes2501": {
+    "src": "/media/wardrobes2501-1a9ca5c4-960.webp",
+    "srcset": "/media/wardrobes2501-1a9ca5c4-480.webp 480w, /media/wardrobes2501-1a9ca5c4-900.webp 900w, /media/wardrobes2501-1a9ca5c4-960.webp 960w",
+    "width": 960,
+    "height": 916,
+    "provenance": "JAROI.pdf page 25, embedded image Image240.jpg"
+  },
+  "wardrobes2502": {
+    "src": "/media/wardrobes2502-fd6cdd31-768.webp",
+    "srcset": "/media/wardrobes2502-fd6cdd31-480.webp 480w, /media/wardrobes2502-fd6cdd31-768.webp 768w",
+    "width": 768,
+    "height": 1024,
+    "provenance": "JAROI.pdf page 25, embedded image Image241.jpg"
+  },
+  "wardrobes2503": {
+    "src": "/media/wardrobes2503-d5a72376-1200.webp",
+    "srcset": "/media/wardrobes2503-d5a72376-480.webp 480w, /media/wardrobes2503-d5a72376-899.webp 899w, /media/wardrobes2503-d5a72376-1200.webp 1200w",
+    "width": 1280,
+    "height": 659,
+    "provenance": "JAROI.pdf page 25, embedded image Image242.jpg"
+  },
+  "wardrobes2504": {
+    "src": "/media/wardrobes2504-ba237a51-631.webp",
+    "srcset": "/media/wardrobes2504-ba237a51-480.webp 480w, /media/wardrobes2504-ba237a51-631.webp 631w",
+    "width": 631,
+    "height": 622,
+    "provenance": "JAROI.pdf page 25, embedded image Image243.jpg"
+  },
+  "wardrobes2602": {
+    "src": "/media/wardrobes2602-7d2bf16d-525.webp",
+    "srcset": "/media/wardrobes2602-7d2bf16d-480.webp 480w, /media/wardrobes2602-7d2bf16d-525.webp 525w",
+    "width": 525,
+    "height": 638,
+    "provenance": "JAROI.pdf page 26, embedded image Image248.jpg"
+  },
+  "wardrobes2603": {
+    "src": "/media/wardrobes2603-18637699-1200.webp",
+    "srcset": "/media/wardrobes2603-18637699-480.webp 480w, /media/wardrobes2603-18637699-900.webp 900w, /media/wardrobes2603-18637699-1200.webp 1200w",
+    "width": 1280,
+    "height": 853,
+    "provenance": "JAROI.pdf page 26, embedded image Image249.jpg"
+  },
+  "wardrobes2604": {
+    "src": "/media/wardrobes2604-b5c26adb-587.webp",
+    "srcset": "/media/wardrobes2604-b5c26adb-480.webp 480w, /media/wardrobes2604-b5c26adb-587.webp 587w",
+    "width": 587,
+    "height": 782,
+    "provenance": "JAROI.pdf page 26, embedded image Image250.jpg"
+  },
+  "wardrobes2701": {
+    "src": "/media/wardrobes2701-07548d51-1024.webp",
+    "srcset": "/media/wardrobes2701-07548d51-480.webp 480w, /media/wardrobes2701-07548d51-900.webp 900w, /media/wardrobes2701-07548d51-1024.webp 1024w",
+    "width": 1024,
+    "height": 768,
+    "provenance": "JAROI.pdf page 27, embedded image Image254.jpg"
+  },
+  "wardrobes2702": {
+    "src": "/media/wardrobes2702-8a11119e-1200.webp",
+    "srcset": "/media/wardrobes2702-8a11119e-480.webp 480w, /media/wardrobes2702-8a11119e-900.webp 900w, /media/wardrobes2702-8a11119e-1200.webp 1200w",
+    "width": 1280,
+    "height": 960,
+    "provenance": "JAROI.pdf page 27, embedded image Image255.jpg"
+  },
+  "wardrobes3001": {
+    "src": "/media/wardrobes3001-c36fdc84-1024.webp",
+    "srcset": "/media/wardrobes3001-c36fdc84-480.webp 480w, /media/wardrobes3001-c36fdc84-900.webp 900w, /media/wardrobes3001-c36fdc84-1024.webp 1024w",
+    "width": 1024,
+    "height": 768,
+    "provenance": "JAROI.pdf page 30, embedded image Image273.jpg"
+  },
+  "wardrobes3002": {
+    "src": "/media/wardrobes3002-2f2f03a7-1200.webp",
+    "srcset": "/media/wardrobes3002-2f2f03a7-480.webp 480w, /media/wardrobes3002-2f2f03a7-900.webp 900w, /media/wardrobes3002-2f2f03a7-1200.webp 1200w",
+    "width": 1280,
+    "height": 960,
+    "provenance": "JAROI.pdf page 30, embedded image Image274.jpg"
+  },
+  "vanities3301": {
+    "src": "/media/vanities3301-2ce4322d-768.webp",
+    "srcset": "/media/vanities3301-2ce4322d-480.webp 480w, /media/vanities3301-2ce4322d-768.webp 768w",
+    "width": 768,
+    "height": 1024,
+    "provenance": "JAROI.pdf page 33, embedded image Image292.jpg"
+  },
+  "vanities3302": {
+    "src": "/media/vanities3302-81641676-768.webp",
+    "srcset": "/media/vanities3302-81641676-480.webp 480w, /media/vanities3302-81641676-768.webp 768w",
+    "width": 768,
+    "height": 1024,
+    "provenance": "JAROI.pdf page 33, embedded image Image293.jpg"
+  },
+  "vanities3401": {
+    "src": "/media/vanities3401-9e8d508e-1024.webp",
+    "srcset": "/media/vanities3401-9e8d508e-480.webp 480w, /media/vanities3401-9e8d508e-900.webp 900w, /media/vanities3401-9e8d508e-1024.webp 1024w",
+    "width": 1024,
+    "height": 768,
+    "provenance": "JAROI.pdf page 34, embedded image Image298.jpg"
+  },
+  "vanities3402": {
+    "src": "/media/vanities3402-9ad1efc2-599.webp",
+    "srcset": "/media/vanities3402-9ad1efc2-480.webp 480w, /media/vanities3402-9ad1efc2-599.webp 599w",
+    "width": 599,
+    "height": 386,
+    "provenance": "JAROI.pdf page 34, embedded image Image299.jpg"
+  },
+  "vanities3601": {
+    "src": "/media/vanities3601-09ed2eb2-768.webp",
+    "srcset": "/media/vanities3601-09ed2eb2-480.webp 480w, /media/vanities3601-09ed2eb2-768.webp 768w",
+    "width": 768,
+    "height": 1024,
+    "provenance": "JAROI.pdf page 36, embedded image Image307.jpg"
+  },
+  "vanities3603": {
+    "src": "/media/vanities3603-c886f877-809.webp",
+    "srcset": "/media/vanities3603-c886f877-480.webp 480w, /media/vanities3603-c886f877-809.webp 809w",
+    "width": 809,
+    "height": 607,
+    "provenance": "JAROI.pdf page 36, embedded image Image309.jpg"
+  },
+  "vanities3604": {
+    "src": "/media/vanities3604-81da7aa3-495.webp",
+    "srcset": "/media/vanities3604-81da7aa3-480.webp 480w, /media/vanities3604-81da7aa3-495.webp 495w",
+    "width": 495,
+    "height": 245,
+    "provenance": "JAROI.pdf page 36, embedded image Image310.jpg"
+  },
+  "tv-storage3703": {
+    "src": "/media/tv-storage3703-e16b5809-329.webp",
+    "srcset": "/media/tv-storage3703-e16b5809-329.webp 329w",
+    "width": 329,
+    "height": 492,
+    "provenance": "JAROI.pdf page 37, embedded image Image317.jpg"
+  },
+  "tv-storage3704": {
+    "src": "/media/tv-storage3704-f55c5867-335.webp",
+    "srcset": "/media/tv-storage3704-f55c5867-335.webp 335w",
+    "width": 335,
+    "height": 490,
+    "provenance": "JAROI.pdf page 37, embedded image Image318.jpg"
+  },
+  "tv-storage3801": {
+    "src": "/media/tv-storage3801-1bc42874-559.webp",
+    "srcset": "/media/tv-storage3801-1bc42874-480.webp 480w, /media/tv-storage3801-1bc42874-559.webp 559w",
+    "width": 559,
+    "height": 416,
+    "provenance": "JAROI.pdf page 38, embedded image Image321.jp2"
+  },
+  "tv-storage3803": {
+    "src": "/media/tv-storage3803-5d967397-400.webp",
+    "srcset": "/media/tv-storage3803-5d967397-400.webp 400w",
+    "width": 400,
+    "height": 596,
+    "provenance": "JAROI.pdf page 38, embedded image Image324.jpg"
+  },
+  "doors4201": {
+    "src": "/media/doors4201-fdefb475-416.webp",
+    "srcset": "/media/doors4201-fdefb475-416.webp 416w",
+    "width": 416,
+    "height": 767,
+    "provenance": "JAROI.pdf page 42, embedded image Image343.jpg"
+  },
+  "doors4202": {
+    "src": "/media/doors4202-26dc0c27-346.webp",
+    "srcset": "/media/doors4202-26dc0c27-346.webp 346w",
+    "width": 346,
+    "height": 554,
+    "provenance": "JAROI.pdf page 42, embedded image Image344.jpg"
+  },
+  "doors4301": {
+    "src": "/media/doors4301-fd20b4f2-331.webp",
+    "srcset": "/media/doors4301-fd20b4f2-331.webp 331w",
+    "width": 331,
+    "height": 475,
+    "provenance": "JAROI.pdf page 43, embedded image Image348.jpg"
+  },
+  "doors4302": {
+    "src": "/media/doors4302-5b902cdb-356.webp",
+    "srcset": "/media/doors4302-5b902cdb-356.webp 356w",
+    "width": 356,
+    "height": 625,
+    "provenance": "JAROI.pdf page 43, embedded image Image349.jpg"
+  },
+  "doors4501": {
+    "src": "/media/doors4501-2f2ad594-309.webp",
+    "srcset": "/media/doors4501-2f2ad594-309.webp 309w",
+    "width": 309,
+    "height": 684,
+    "provenance": "JAROI.pdf page 45, embedded image Image357.jpg"
+  },
+  "doors4502": {
+    "src": "/media/doors4502-e90fcf70-411.webp",
+    "srcset": "/media/doors4502-e90fcf70-411.webp 411w",
+    "width": 411,
+    "height": 665,
+    "provenance": "JAROI.pdf page 45, embedded image Image358.jpg"
+  },
+  "heroConcept": {
+    "src": "/media/heroConcept-946afcd3-1672.webp",
+    "srcset": "/media/heroConcept-946afcd3-640.webp 640w, /media/heroConcept-946afcd3-1100.webp 1100w, /media/heroConcept-946afcd3-1672.webp 1672w",
+    "width": 1672,
+    "height": 941,
+    "provenance": "AI-generated concept interior, built-in image generation, 19 December 2026"
+  },
+  "heroConceptMobile": {
+    "src": "/media/heroConceptMobile-939373f0-1086.webp",
+    "srcset": "/media/heroConceptMobile-939373f0-480.webp 480w, /media/heroConceptMobile-939373f0-800.webp 800w, /media/heroConceptMobile-939373f0-1086.webp 1086w",
+    "width": 1086,
+    "height": 1448,
+    "provenance": "AI-generated portrait concept interior, built-in image generation, 19 December 2026"
+  }
+}

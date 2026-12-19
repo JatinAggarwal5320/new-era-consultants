@@ -1,0 +1,9 @@
+---
+import CataloguePage from '../../components/CataloguePage.astro';
+import { filters } from '../../data/catalogue';
+export function getStaticPaths() {
+  return filters.filter(filter => filter.id !== 'all').map(filter => ({ params: { category: filter.id }, props: { categoryId: filter.id } }));
+}
+const { categoryId } = Astro.props;
+---
+<CataloguePage categoryId={categoryId} />

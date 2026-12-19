@@ -1,0 +1,181 @@
+{
+  "checks": [
+    "Original NE mark retained",
+    "No View room cursor",
+    "Hero is labelled concept artwork",
+    "Eight selected designs on homepage",
+    "Hardware module deferred initially",
+    "Hero responds to mouse movement",
+    "Below-fold card waits for scroll reveal",
+    "Scrolling reveals the collection cards",
+    "Card tilt responds to mouse movement",
+    "Architectural background texture installed",
+    "Homepage design preview works",
+    "Preview connects to dedicated design page",
+    "Expanded homepage gallery switches design",
+    "Real-room hotspot explorer still works",
+    "3D hardware finish controls retained",
+    "3D hardware layer separation retained",
+    "158 unique design cards available",
+    "24 designs shown initially",
+    "Inner pages skip brand opening",
+    "Load more reveals next 24 designs",
+    "Load more moves keyboard focus to a new design",
+    "Reference search tolerates missing spaces",
+    "Reference search finds correct design",
+    "Category filter updates result count",
+    "Category has a real shareable route",
+    "Filtered category survives reload",
+    "Empty results state appears",
+    "Reset restores all collections",
+    "Name sorting updates URL",
+    "Fitted interiors filter works",
+    "Browser back restores category state",
+    "Homepage, catalogue and design page fit eight widths from 320 to 1920",
+    "Individual design displays correct reference",
+    "Design enquiry includes email and design identity",
+    "Larger product view opens",
+    "Product image dialog restores focus",
+    "Mobile category selector works",
+    "Mobile navigation locks background",
+    "Mobile Escape closes navigation",
+    "Mobile navigation releases background",
+    "Category pages browse without JavaScript",
+    "No-JavaScript mobile navigation available",
+    "Reduced motion skips opening",
+    "Reduced motion does not hide sections",
+    "No page errors or failed HTTP responses in tested flows",
+    "New concept hero sources switch correctly at eight screen widths",
+    "Desktop collection menu closes with Escape",
+    "All generated pages have valid local links, image variants and anchor destinations"
+  ],
+  "widths": [
+    {
+      "path": "/",
+      "width": 320,
+      "scrollWidth": 320
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "scrollWidth": 390
+    },
+    {
+      "path": "/",
+      "width": 560,
+      "scrollWidth": 560
+    },
+    {
+      "path": "/",
+      "width": 800,
+      "scrollWidth": 800
+    },
+    {
+      "path": "/",
+      "width": 801,
+      "scrollWidth": 801
+    },
+    {
+      "path": "/",
+      "width": 1024,
+      "scrollWidth": 1024
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "scrollWidth": 1440
+    },
+    {
+      "path": "/",
+      "width": 1920,
+      "scrollWidth": 1920
+    },
+    {
+      "path": "/collections/",
+      "width": 320,
+      "scrollWidth": 320
+    },
+    {
+      "path": "/collections/",
+      "width": 390,
+      "scrollWidth": 390
+    },
+    {
+      "path": "/collections/",
+      "width": 560,
+      "scrollWidth": 560
+    },
+    {
+      "path": "/collections/",
+      "width": 800,
+      "scrollWidth": 800
+    },
+    {
+      "path": "/collections/",
+      "width": 801,
+      "scrollWidth": 801
+    },
+    {
+      "path": "/collections/",
+      "width": 1024,
+      "scrollWidth": 1024
+    },
+    {
+      "path": "/collections/",
+      "width": 1440,
+      "scrollWidth": 1440
+    },
+    {
+      "path": "/collections/",
+      "width": 1920,
+      "scrollWidth": 1920
+    },
+    {
+      "path": "/designs/ac-1013/",
+      "width": 320,
+      "scrollWidth": 320
+    },
+    {
+      "path": "/designs/ac-1013/",
+      "width": 390,
+      "scrollWidth": 390
+    },
+    {
+      "path": "/designs/ac-1013/",
+      "width": 560,
+      "scrollWidth": 560
+    },
+    {
+      "path": "/designs/ac-1013/",
+      "width": 800,
+      "scrollWidth": 800
+    },
+    {
+      "path": "/designs/ac-1013/",
+      "width": 801,
+      "scrollWidth": 801
+    },
+    {
+      "path": "/designs/ac-1013/",
+      "width": 1024,
+      "scrollWidth": 1024
+    },
+    {
+      "path": "/designs/ac-1013/",
+      "width": 1440,
+      "scrollWidth": 1440
+    },
+    {
+      "path": "/designs/ac-1013/",
+      "width": 1920,
+      "scrollWidth": 1920
+    }
+  ],
+  "errors": [],
+  "httpErrors": [],
+  "buildPages": 177,
+  "designs": 158,
+  "families": 16,
+  "localLinksAndAssetsChecked": 22081,
+  "brokenLocalReferences": []
+}
