@@ -91,9 +91,6 @@
   touch-action: pan-y;
 }
 
-#hardware[data-viewer-state=active] .viewer-poster {
-  visibility: hidden;
-}
 
 #hardware:not([data-viewer-state=active]) .pointer-cue {
   display: none;
@@ -128,12 +125,12 @@
 
   .hardware-object {
     grid-column: 1;
-    grid-row: 2;
+    grid-row: 3;
   }
 
   .hardware-study-controls {
     grid-column: 1;
-    grid-row: 3;
+    grid-row: 2;
     margin-top: 0;
   }
 
@@ -152,100 +149,26 @@
   }
 }
 
-/* Keep the same materials and layout while removing costly touch-scroll effects. */
+/* The reveal choreography and frosted header use the original motion styles.
+   Only identity perspective layers, which do not move without a mouse, are omitted. */
 
-@media(max-width:800px),(hover:none),(pointer:coarse) {
+@media (hover:none),(pointer:coarse) {
 
-  .site-header {
-    -webkit-backdrop-filter: none!important;
-    backdrop-filter: none!important;
-    background: #090908;
+  .depth-surface,.depth-surface:hover {
+    transform: none!important;
   }
 
-  dialog::backdrop {
-    -webkit-backdrop-filter: none!important;
-    backdrop-filter: none!important;
-    background: #030302ed;
+  .viewer canvas {
+    touch-action: pan-y;
   }
 
   .pointer-cue {
     display: none;
   }
-
-  .depth-surface,.depth-surface:hover {
-    transform: none!important;
-    box-shadow: none;
-    transition: none;
-  }
-
-  .motion-ready [data-reveal] {
-    translate: none;
-    transition: opacity .28s ease;
-    transition-delay: 0ms;
-  }
-
-  .motion-ready [data-reveal].is-revealed {
-    translate: none;
-  }
-
-  .hero-photo,.hero-visual:hover .hero-photo,.room-picture>img,.room-picture:hover>img {
-    transform: none;
-    transition: none;
-  }
-
-  .hero-copy {
-    transform: none;
-    transition: none;
-  }
-
-  .hero-frame::after,.card-light,.collection-image::after,.primary-cta::before {
-    display: none;
-  }
-
-  .primary-cta:hover {
-    transform: none;
-    box-shadow: none;
-  }
-
-  .viewer-launch:hover {
-    transform: translateX(-50%);
-  }
-
-  .collection-card:hover .collection-image>img,.design-card:hover img,.detail-image:hover>img {
-    transform: none;
-    transition: none;
-  }
-
-  .hero-scroll::after {
-    animation: none;
-  }
-
-  .hero-copy>.eyebrow,.hero-copy>.royal-ornament,.hero-copy h1,.hero-description,.hero-actions {
-    animation-name: mobile-arrival;
-    animation-duration: .4s;
-    animation-delay: 1.1s;
-    filter: none;
-  }
-
-  .viewer canvas {
-    transition: none;
-  }
-
-  .viewer-caption {
-    font-size: 7px;
-    letter-spacing: .03em;
-  }
 }
 
-@keyframes mobile-arrival {
-
-  from {
-    opacity: 0;
-  }
-
-  to {
-    opacity: 1;
-  }
+.motion-ready [data-reveal].is-revealed {
+  translate: none;
 }
 
 @media(prefers-reduced-motion:reduce) {
@@ -255,4 +178,10 @@
     translate: none;
     transition: none;
   }
+}
+
+.hardware-study-controls>.concept-note {
+  font-size: 10px;
+  color: #a89f8e;
+  margin-top: 18px;
 }

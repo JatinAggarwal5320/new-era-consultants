@@ -1,5 +1,6 @@
 import { desktopMotionQuery } from './device.js';
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+const useScrollMotion = () => !reducedMotion.matches && !navigator.connection?.saveData;
 const useDepthMotion = () => desktopMotionQuery.matches && !reducedMotion.matches && !navigator.connection?.saveData;
 const main = document.querySelector('main');
 const footer = document.querySelector('#site-footer');
@@ -121,11 +122,12 @@ function paintScroll() {
   scrollFrame = 0;
   // A local transform avoids invalidating inherited styles throughout the page.
   if (progress) progress.style.transform = `scaleX(${scrollRange > 0 ? Math.min(1, Math.max(0, scrollY / scrollRange)) : 0})`;
-  if (!useDepthMotion()) return;
+  if (!useScrollMotion()) return;
   for (const target of activeParallax) {
     const rect = target.getBoundingClientRect();
     const distance = Math.max(-1, Math.min(1, (innerHeight / 2 - rect.top - rect.height / 2) / innerHeight));
-    target.style.setProperty('--scroll-y', `${distance * Number(target.dataset.parallax)}px`);
+    const image = target.querySelector('img');
+    if (image) image.style.setProperty('--scroll-y', `${distance * Number(target.dataset.parallax)}px`);
   }
 }
 function scheduleScroll() { if (!scrollFrame) scrollFrame = requestAnimationFrame(paintScroll); }

@@ -8,6 +8,18 @@ import Photo from './Photo.astro';
       <p class="eyebrow light-eyebrow">THE FINISHING DETAILS</p>
       <h2 id="hardware-heading">Architectural<br />Hardware</h2>
       <p>Handles, fittings and the details that connect a room. Explore form, proportion and finish in three dimensions.</p>
+    </div>
+    <div class="hardware-study-controls">
+      <fieldset class="finishes" disabled>
+        <legend>EXPLORE THE FINISH</legend>
+        <div class="swatch-row">
+          <button class="finish is-selected" type="button" data-finish="brass" aria-label="Brushed brass" aria-pressed="true"><span class="swatch swatch-brass"></span><span class="finish-check" aria-hidden="true">✓</span></button>
+          <button class="finish" type="button" data-finish="steel" aria-label="Satin steel" aria-pressed="false"><span class="swatch swatch-steel"></span><span class="finish-check" aria-hidden="true">✓</span></button>
+          <button class="finish" type="button" data-finish="graphite" aria-label="Graphite" aria-pressed="false"><span class="swatch swatch-graphite"></span><span class="finish-check" aria-hidden="true">✓</span></button>
+          <span id="finish-name">Brushed brass</span>
+        </div>
+      </fieldset>
+      <button class="assembly-button" id="assembly-button" aria-pressed="false" type="button" disabled><span id="assembly-label">Separate the layers</span><Arrow /></button>
       <p class="concept-note">Concept model · a study of form and finish.</p>
     </div>
     <div class="hardware-object">
@@ -25,18 +37,6 @@ import Photo from './Photo.astro';
         <span>TAKE A CLOSER LOOK</span>
         <div class="tool-buttons"><button type="button" id="rotate-left" aria-label="Rotate left" disabled>↶</button><button type="button" id="rotate-right" aria-label="Rotate right" disabled>↷</button><button type="button" id="zoom-in" aria-label="Zoom in" disabled>+</button><button type="button" id="zoom-out" aria-label="Zoom out" disabled>−</button><button type="button" id="reset-view" disabled>Reset</button></div>
       </div>
-    </div>
-    <div class="hardware-study-controls" hidden>
-      <fieldset class="finishes" disabled>
-        <legend>EXPLORE THE FINISH</legend>
-        <div class="swatch-row">
-          <button class="finish is-selected" type="button" data-finish="brass" aria-label="Brushed brass" aria-pressed="true"><span class="swatch swatch-brass"></span><span class="finish-check" aria-hidden="true">✓</span></button>
-          <button class="finish" type="button" data-finish="steel" aria-label="Satin steel" aria-pressed="false"><span class="swatch swatch-steel"></span><span class="finish-check" aria-hidden="true">✓</span></button>
-          <button class="finish" type="button" data-finish="graphite" aria-label="Graphite" aria-pressed="false"><span class="swatch swatch-graphite"></span><span class="finish-check" aria-hidden="true">✓</span></button>
-          <span id="finish-name">Brushed brass</span>
-        </div>
-      </fieldset>
-      <button class="assembly-button" id="assembly-button" aria-pressed="false" type="button" disabled><span id="assembly-label">Separate the layers</span><Arrow /></button>
     </div>
   </div>
   <p class="sr-only" id="study-announcement" aria-live="polite"></p>

@@ -1,37 +1,34 @@
 {
   "checks": [
-    "Touch header has no live backdrop blur",
-    "Touch hero has no moving image layer",
-    "Touch cards have no perspective layer",
-    "Background uses static raster instead of SVG filters",
-    "3D is opt-in on a touchscreen",
-    "No 3D module or canvas while browsing",
-    "Swipe over the poster scrolls the page",
-    "Scrolling does not write inherited progress variables",
-    "Scrolling on mobile does not update parallax",
-    "Tap loads the interactive model",
-    "Phone viewer selects lightweight quality",
-    "Phone canvas caps render resolution",
-    "Lightweight 3D finishes visibly change",
-    "Lightweight layer controls work",
-    "Close restores the scrollable image",
-    "Closed canvas does not capture touch",
-    "Reopening reuses a single WebGL canvas",
-    "Real room explorer still opens",
-    "Mobile navigation still locks background",
-    "Mobile navigation releases background",
-    "Mobile catalogue search still works",
-    "Mobile category filtering still works",
-    "Desktop retains mouse-driven hero motion",
-    "Desktop retains blurred header",
-    "Desktop still starts 3D on approach",
-    "Desktop finish controls still work",
-    "Hardware layout fits widths from 320 to 1440",
-    "Reduced motion does not automatically start 3D",
-    "Unavailable WebGL retains the poster and normal browsing",
-    "No page errors during normal mobile and desktop flows",
-    "Phone collection thumbnails use appropriately smaller variants",
-    "Antialiased lightweight viewer still activates, changes finish, closes and reopens"
+    "Original mobile typography, colors, header blur and reveal timing retained",
+    "Original opening choreography retained",
+    "Mobile image parallax is retained",
+    "Scroll progress avoids inherited document-wide updates",
+    "Scroll reveals finish without a permanent translate layer",
+    "3D still starts automatically on mobile after scrolling settles",
+    "Mobile retains antialiased 3D with adaptive rendering",
+    "Vertical touch scrolling is allowed over the active canvas",
+    "Material controls remain above the mobile product display",
+    "Pre-rendered material maps are loaded",
+    "An active 3D canvas no longer traps vertical swipes",
+    "Sideways touch drags still rotate the 3D product",
+    "Mobile finish selection works",
+    "Mobile layer controls work",
+    "User can pause the interactive view",
+    "A manually closed scene stays closed",
+    "Reopening retains one canvas",
+    "Mobile menu locks the background",
+    "Mobile menu releases the background",
+    "Real-room explorer remains available",
+    "Catalogue search is preserved",
+    "Category browsing is preserved",
+    "Desktop mouse-driven hero remains",
+    "Desktop automatically uses full 3D quality",
+    "Refined hardware layout fits 320 through 1440 pixels",
+    "Reduced-motion preference keeps activation manual",
+    "Data Saver retains manual activation and interactive touch scrolling",
+    "Matching poster hands over to the rendered scene",
+    "Unsupported WebGL retains the poster and normal browsing"
   ],
   "errors": [],
   "widths": [
@@ -56,5 +53,23 @@
       "scroll": 1440
     }
   ],
-  "finishPixelChange": 17613
+  "appearance": {
+    "original": {
+      "font": "Cinzel, Georgia, serif",
+      "fontSize": "39.3px",
+      "color": "rgb(241, 235, 223)",
+      "headerBlur": "blur(16px)",
+      "revealDuration": "0.8s, 0.9s",
+      "bodyBackground": "rgb(9, 9, 8)"
+    },
+    "refined": {
+      "font": "Cinzel, Georgia, serif",
+      "fontSize": "39.3px",
+      "color": "rgb(241, 235, 223)",
+      "headerBlur": "blur(16px)",
+      "revealDuration": "0.8s, 0.9s",
+      "bodyBackground": "rgb(9, 9, 8)"
+    }
+  },
+  "rotationPixels": 242714
 }

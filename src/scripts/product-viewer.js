@@ -4,8 +4,9 @@ import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.j
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { RectAreaLightUniformsLib } from 'three/addons/lights/RectAreaLightUniformsLib.js';
 import { useLightweightViewer } from './device.js';
+import materialAssets from '../data/viewer-assets.json';
 
-export function initProductViewer(root) {
+export async function initProductViewer(root) {
 const viewer = root.querySelector('#viewer');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const finePointer = matchMedia('(hover: hover) and (pointer: fine)');
@@ -74,13 +75,13 @@ function brushedTexture() {
 
 try {
   const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: lowPower ? 'low-power' : 'high-performance' });
-  renderer.setPixelRatio(Math.min(devicePixelRatio, lowPower ? 1.25 : 2));
+  renderer.setPixelRatio(Math.min(devicePixelRatio, lowPower ? 1.5 : 2));
   renderer.setClearColor(0x000000, 0);
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
   renderer.toneMappingExposure = 1.0;
-  renderer.shadowMap.enabled = !lowPower;
-  renderer.shadowMap.type = THREE.VSMShadowMap;
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = lowPower ? THREE.PCFSoftShadowMap : THREE.VSMShadowMap;
   RectAreaLightUniformsLib.init();
   renderer.domElement.setAttribute('aria-label', 'Three-dimensional concept door pull on a walnut panel. Use the view buttons to rotate and zoom.');
   renderer.domElement.setAttribute('role', 'img');
@@ -105,6 +106,8 @@ try {
   controls.enableZoom = false;
   controls.mouseButtons = { LEFT: THREE.MOUSE.ROTATE, MIDDLE: THREE.MOUSE.DOLLY, RIGHT: null };
   controls.update();
+  // Vertical touch gestures belong to the page; sideways drags rotate the model.
+  if (!finePointer.matches) renderer.domElement.style.touchAction = 'pan-y';
 
   const pmrem = new THREE.PMREMGenerator(renderer);
   const environment = new RoomEnvironment();
@@ -117,7 +120,7 @@ try {
   scene.add(hemi);
   const key = new THREE.SpotLight(0xffedcc, 55, 35, Math.PI / 5, 0.65, 1.5);
   key.position.set(-3.5, 6.5, 6);
-  key.castShadow = !lowPower;
+  key.castShadow = true;
   key.shadow.mapSize.set(lowPower ? 512 : 2048, lowPower ? 512 : 2048);
   key.shadow.bias = -0.0003;
   key.shadow.normalBias = 0.03;
@@ -136,9 +139,15 @@ try {
 
   const group = new THREE.Group();
   scene.add(group);
-  const woodMap = walnutTexture();
+  const textureLoader = new THREE.TextureLoader();
+  const [woodMap, grain] = await Promise.all([
+    textureLoader.loadAsync(lowPower ? materialAssets.woodMobile : materialAssets.woodFull).catch(() => walnutTexture()),
+    textureLoader.loadAsync(lowPower ? materialAssets.brushedMobile : materialAssets.brushedFull).catch(() => brushedTexture()),
+  ]);
+  woodMap.colorSpace = THREE.SRGBColorSpace;
   woodMap.anisotropy = Math.min(lowPower ? 2 : 8, renderer.capabilities.getMaxAnisotropy());
-  const grain = brushedTexture();
+  grain.wrapS = grain.wrapT = THREE.RepeatWrapping;
+  grain.repeat.set(1, 3);
   const wood = new THREE.MeshStandardMaterial({ map: woodMap, color: 0x76614d, roughness: 0.49, metalness: 0, bumpMap: woodMap, bumpScale: 0.009 });
   const darkWood = new THREE.MeshStandardMaterial({ color: 0x38291f, roughness: 0.62 });
   const metal = new THREE.MeshPhysicalMaterial({ color: 0xc3a365, metalness: 1, roughness: 0.38, roughnessMap: grain, bumpMap: grain, bumpScale: 0.0007, envMapIntensity: 1.8, clearcoat: 0.06, clearcoatRoughness: 0.35 });
@@ -234,11 +243,12 @@ try {
   let frame = 0;
   let inView = true;
   let active = true;
+  let initialized = false;
   const desiredColor = new THREE.Color(finishes.brass.color);
   const pointerCue = root.querySelector('#pointer-cue');
 
   function requestRender() {
-    if (!frame && active && inView && !document.hidden) frame = requestAnimationFrame(render);
+    if (!frame && initialized && active && inView && !document.hidden) frame = requestAnimationFrame(render);
   }
 
   function approach(object, key, target, smoothing, epsilon = 0.0001) {
@@ -396,7 +406,9 @@ try {
   });
 
   resize();
-  renderer.compile(scene, camera);
+  await renderer.compileAsync(scene, camera);
+  if (renderer.getContext().isContextLost()) throw new Error('Graphics context unavailable');
+  initialized = true;
   renderer.render(scene, camera);
   viewer.classList.add('is-ready');
   viewer.dataset.ready = 'true';
