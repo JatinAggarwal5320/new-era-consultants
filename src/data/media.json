@@ -1188,5 +1188,19 @@
     "width": 1086,
     "height": 1448,
     "provenance": "AI-generated portrait concept interior, built-in image generation, 19 December 2026"
+  },
+  "hardwarePoster": {
+    "src": "/media/hardwarePoster-9aff141f-540.webp",
+    "srcset": "/media/hardwarePoster-9aff141f-360.webp 360w, /media/hardwarePoster-9aff141f-540.webp 540w",
+    "width": 541,
+    "height": 701,
+    "provenance": "Pre-rendered existing procedural hardware model"
+  },
+  "marbleTexture": {
+    "src": "/media/marbleTexture-035961e6-1200.webp",
+    "srcset": "/media/marbleTexture-035961e6-1200.webp 1200w",
+    "width": 1800,
+    "height": 1200,
+    "provenance": "Raster export of the existing decorative black-marble.svg"
   }
 }

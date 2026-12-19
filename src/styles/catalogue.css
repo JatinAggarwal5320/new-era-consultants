@@ -31,7 +31,7 @@
 
 .catalogue-heading {
   border-bottom: 1px solid var(--line);
-  background: linear-gradient(#09090890,#09090890),url('/media/black-marble.svg');
+  background: linear-gradient(#09090890,#09090890),url('/media/marbleTexture-035961e6-1200.webp');
   background-size: cover;
 }
 
@@ -397,7 +397,7 @@
   text-align: center;
   border: 1px solid #695335;
   margin-block: 0 70px;
-  background: linear-gradient(#09090888,#09090888),url('/media/black-marble.svg');
+  background: linear-gradient(#09090888,#09090888),url('/media/marbleTexture-035961e6-1200.webp');
   background-size: cover;
 }
 

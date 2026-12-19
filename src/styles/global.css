@@ -668,7 +668,7 @@ h2 em,h1 em {
   text-align: center;
   padding: 75px 30px 65px;
   border-bottom: 1px solid var(--line);
-  background-image: linear-gradient(#09090870,#09090870),url('/media/black-marble.svg');
+  background-image: linear-gradient(#09090870,#09090870),url('/media/marbleTexture-035961e6-1200.webp');
   background-size: cover;
 }
 
@@ -852,7 +852,7 @@ h2 em,h1 em {
 }
 
 .featured-section {
-  background: linear-gradient(#14110db3,#14110db3),url('/media/black-marble.svg');
+  background: linear-gradient(#14110db3,#14110db3),url('/media/marbleTexture-035961e6-1200.webp');
   background-size: cover;
   border-block: 1px solid var(--line);
   overflow: hidden;
@@ -1450,7 +1450,7 @@ h2 em,h1 em {
 }
 
 .perspective-band {
-  background: linear-gradient(#09090855,#09090855),url('/media/black-marble.svg');
+  background: linear-gradient(#09090855,#09090855),url('/media/marbleTexture-035961e6-1200.webp');
   background-size: cover;
   border-block: 1px solid var(--line);
 }
@@ -1481,7 +1481,7 @@ h2 em,h1 em {
   margin-block: 75px;
   padding: 65px 35px;
   text-align: center;
-  background: linear-gradient(#09090855,#09090855),url('/media/black-marble.svg');
+  background: linear-gradient(#09090855,#09090855),url('/media/marbleTexture-035961e6-1200.webp');
   background-size: cover;
 }
 

@@ -1,59 +1,45 @@
 ---
 import Arrow from './Arrow.astro';
+import Photo from './Photo.astro';
 ---
-<section class="hardware-section" id="hardware" aria-labelledby="hardware-heading">
+<section class="hardware-section" id="hardware" aria-labelledby="hardware-heading" data-viewer-state="poster">
   <div class="hardware-inner page-width">
     <div class="hardware-copy">
       <p class="eyebrow light-eyebrow">THE FINISHING DETAILS</p>
       <h2 id="hardware-heading">Architectural<br />Hardware</h2>
       <p>Handles, fittings and the details that connect a room. Explore form, proportion and finish in three dimensions.</p>
-      <div class="hardware-study-controls">
-        <fieldset class="finishes" disabled>
-          <legend>EXPLORE THE FINISH</legend>
-          <div class="swatch-row">
-            <button class="finish is-selected" type="button" data-finish="brass" aria-label="Brushed brass" aria-pressed="true"><span class="swatch swatch-brass"></span><span class="finish-check" aria-hidden="true">✓</span></button>
-            <button class="finish" type="button" data-finish="steel" aria-label="Satin steel" aria-pressed="false"><span class="swatch swatch-steel"></span><span class="finish-check" aria-hidden="true">✓</span></button>
-            <button class="finish" type="button" data-finish="graphite" aria-label="Graphite" aria-pressed="false"><span class="swatch swatch-graphite"></span><span class="finish-check" aria-hidden="true">✓</span></button>
-            <span id="finish-name">Brushed brass</span>
-          </div>
-        </fieldset>
-        <button class="assembly-button" id="assembly-button" aria-pressed="false" type="button" disabled><span id="assembly-label">Separate the layers</span><Arrow /></button>
-      </div>
+    </div>
+    <div class="hardware-study-controls">
+      <fieldset class="finishes" disabled>
+        <legend>EXPLORE THE FINISH</legend>
+        <div class="swatch-row">
+          <button class="finish is-selected" type="button" data-finish="brass" aria-label="Brushed brass" aria-pressed="true"><span class="swatch swatch-brass"></span><span class="finish-check" aria-hidden="true">✓</span></button>
+          <button class="finish" type="button" data-finish="steel" aria-label="Satin steel" aria-pressed="false"><span class="swatch swatch-steel"></span><span class="finish-check" aria-hidden="true">✓</span></button>
+          <button class="finish" type="button" data-finish="graphite" aria-label="Graphite" aria-pressed="false"><span class="swatch swatch-graphite"></span><span class="finish-check" aria-hidden="true">✓</span></button>
+          <span id="finish-name">Brushed brass</span>
+        </div>
+      </fieldset>
+      <button class="assembly-button" id="assembly-button" aria-pressed="false" type="button" disabled><span id="assembly-label">Separate the layers</span><Arrow /></button>
       <p class="concept-note">Concept model · a study of form and finish.</p>
     </div>
     <div class="hardware-object">
-      <div class="viewer" id="viewer" role="region" aria-label="Interactive concept door pull">
+      <div class="viewer" id="viewer" role="region" aria-label="Concept door pull preview">
+        <Photo name="hardwarePoster" alt="Concept brass door pull on a moulded walnut panel" class="viewer-poster" sizes="(max-width: 800px) 90vw, 50vw" />
         <span class="object-index">N° 001 / MATERIAL STUDY</span>
-        <div class="loading-state" id="loading-state" role="status"><span class="loader-mark"></span><p>Setting the light…</p></div>
-        <div class="fallback" id="viewer-fallback" hidden><p>A study in form and finish.</p><svg viewBox="0 0 320 440" role="img" aria-label="Concept brass pull on a timber panel"><defs><linearGradient id="wood" x2="1" y2="0"><stop stop-color="#573c2a"/><stop offset=".5" stop-color="#8c6646"/><stop offset="1" stop-color="#4a3326"/></linearGradient><linearGradient id="brass" x2="1" y2="0"><stop stop-color="#71562b"/><stop offset=".4" stop-color="#e2c58b"/><stop offset="1" stop-color="#665027"/></linearGradient></defs><path d="M80 30 265 62v340L80 370Z" fill="#3f2b22"/><path d="M60 25 245 57v340L60 365Z" fill="url(#wood)"/><ellipse cx="150" cy="110" rx="19" ry="22" fill="url(#brass)"/><ellipse cx="150" cy="310" rx="19" ry="22" fill="url(#brass)"/><path d="M150 110h23q12 0 12 16v168q0 16-12 16h-23" fill="none" stroke="url(#brass)" stroke-width="18" stroke-linecap="round"/></svg></div>
+        <button type="button" class="viewer-launch primary-cta" id="activate-viewer">Explore in 3D <Arrow /></button>
+        <button type="button" class="viewer-close" id="close-viewer" hidden>Close 3D <span aria-hidden="true">×</span></button>
+        <div class="loading-state" id="loading-state" role="status" hidden><span class="loader-mark"></span><p>Opening the interactive view…</p></div>
+        <div class="fallback" id="viewer-fallback" role="status" hidden><p>Interactive preview unavailable.</p></div>
         <div class="pointer-cue" id="pointer-cue" aria-hidden="true">↔<span>DRAG</span></div>
-        <div class="viewer-caption"><span aria-hidden="true">+</span><span id="viewer-hint">MOVE TO SHIFT THE LIGHT · DRAG TO ROTATE</span></div>
+        <div class="viewer-caption"><span aria-hidden="true">+</span><span id="viewer-hint">CONCEPT DOOR PULL · BRUSHED BRASS</span></div>
       </div>
-      <div class="viewer-tools" role="group" aria-label="Adjust the product view">
+      <div class="viewer-tools" role="group" aria-label="Adjust the product view" hidden>
         <span>TAKE A CLOSER LOOK</span>
         <div class="tool-buttons"><button type="button" id="rotate-left" aria-label="Rotate left" disabled>↶</button><button type="button" id="rotate-right" aria-label="Rotate right" disabled>↷</button><button type="button" id="zoom-in" aria-label="Zoom in" disabled>+</button><button type="button" id="zoom-out" aria-label="Zoom out" disabled>−</button><button type="button" id="reset-view" disabled>Reset</button></div>
       </div>
     </div>
   </div>
   <p class="sr-only" id="study-announcement" aria-live="polite"></p>
-  <noscript><style>#hardware .loading-state { display: none; } #hardware #viewer-fallback[hidden] { display: block; }</style></noscript>
+  <noscript><style>#activate-viewer{display:none!important}#viewer-fallback[hidden]{display:block!important}</style></noscript>
 </section>
-<script>
-  const section = document.querySelector<HTMLElement>('#hardware');
-  if (section) {
-    const observer = new IntersectionObserver(async ([entry]) => {
-      if (!entry.isIntersecting) return;
-      observer.disconnect();
-      try {
-        const { initProductViewer } = await import('../scripts/product-viewer.js');
-        initProductViewer(section);
-      } catch {
-        const fallback = section.querySelector<HTMLElement>('#viewer-fallback');
-        const loading = section.querySelector<HTMLElement>('#loading-state');
-        if (fallback) fallback.hidden = false;
-        if (loading) loading.hidden = true;
-      }
-    }, { rootMargin: '350px' });
-    observer.observe(section);
-  }
-</script>
+<script>import '../scripts/viewer-loader.js';</script>

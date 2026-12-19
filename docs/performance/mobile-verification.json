@@ -1,0 +1,75 @@
+{
+  "checks": [
+    "Original mobile typography, colors, header blur and reveal timing retained",
+    "Original opening choreography retained",
+    "Mobile image parallax is retained",
+    "Scroll progress avoids inherited document-wide updates",
+    "Scroll reveals finish without a permanent translate layer",
+    "3D still starts automatically on mobile after scrolling settles",
+    "Mobile retains antialiased 3D with adaptive rendering",
+    "Vertical touch scrolling is allowed over the active canvas",
+    "Material controls remain above the mobile product display",
+    "Pre-rendered material maps are loaded",
+    "An active 3D canvas no longer traps vertical swipes",
+    "Sideways touch drags still rotate the 3D product",
+    "Mobile finish selection works",
+    "Mobile layer controls work",
+    "User can pause the interactive view",
+    "A manually closed scene stays closed",
+    "Reopening retains one canvas",
+    "Mobile menu locks the background",
+    "Mobile menu releases the background",
+    "Real-room explorer remains available",
+    "Catalogue search is preserved",
+    "Category browsing is preserved",
+    "Desktop mouse-driven hero remains",
+    "Desktop automatically uses full 3D quality",
+    "Refined hardware layout fits 320 through 1440 pixels",
+    "Reduced-motion preference keeps activation manual",
+    "Data Saver retains manual activation and interactive touch scrolling",
+    "Matching poster hands over to the rendered scene",
+    "Unsupported WebGL retains the poster and normal browsing"
+  ],
+  "errors": [],
+  "widths": [
+    {
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "width": 393,
+      "scroll": 393
+    },
+    {
+      "width": 800,
+      "scroll": 800
+    },
+    {
+      "width": 801,
+      "scroll": 801
+    },
+    {
+      "width": 1440,
+      "scroll": 1440
+    }
+  ],
+  "appearance": {
+    "original": {
+      "font": "Cinzel, Georgia, serif",
+      "fontSize": "39.3px",
+      "color": "rgb(241, 235, 223)",
+      "headerBlur": "blur(16px)",
+      "revealDuration": "0.8s, 0.9s",
+      "bodyBackground": "rgb(9, 9, 8)"
+    },
+    "refined": {
+      "font": "Cinzel, Georgia, serif",
+      "fontSize": "39.3px",
+      "color": "rgb(241, 235, 223)",
+      "headerBlur": "blur(16px)",
+      "revealDuration": "0.8s, 0.9s",
+      "bodyBackground": "rgb(9, 9, 8)"
+    }
+  },
+  "rotationPixels": 242714
+}
