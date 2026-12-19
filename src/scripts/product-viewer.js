@@ -3,11 +3,13 @@ import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { RectAreaLightUniformsLib } from 'three/addons/lights/RectAreaLightUniformsLib.js';
+import { useLightweightViewer } from './device.js';
 
 export function initProductViewer(root) {
 const viewer = root.querySelector('#viewer');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const finePointer = matchMedia('(hover: hover) and (pointer: fine)');
+const lowPower = useLightweightViewer();
 const announce = (message) => { root.querySelector('#study-announcement').textContent = message; };
 
 // Deterministic textures keep the study self-contained and avoid external artwork.
@@ -20,9 +22,10 @@ function randomSequence(seed) {
 
 function walnutTexture() {
   const canvas = document.createElement('canvas');
-  canvas.width = 1024;
-  canvas.height = 2048;
+  canvas.width = lowPower ? 512 : 1024;
+  canvas.height = lowPower ? 1024 : 2048;
   const context = canvas.getContext('2d');
+  if (lowPower) context.scale(0.5, 0.5);
   const gradient = context.createLinearGradient(0, 0, 1024, 0);
   gradient.addColorStop(0, '#684c36');
   gradient.addColorStop(0.24, '#876246');
@@ -31,7 +34,7 @@ function walnutTexture() {
   context.fillStyle = gradient;
   context.fillRect(0, 0, 1024, 2048);
   const random = randomSequence(761);
-  for (let i = 0; i < 2600; i++) {
+  for (let i = 0; i < (lowPower ? 700 : 2600); i++) {
     const x = random() * 1060 - 20;
     const frequency = 0.001 + random() * 0.002;
     const phase = random() * Math.PI * 2;
@@ -53,16 +56,15 @@ function walnutTexture() {
 
 function brushedTexture() {
   const canvas = document.createElement('canvas');
-  canvas.width = 1024;
-  canvas.height = 1024;
+  canvas.width = canvas.height = lowPower ? 256 : 1024;
   const context = canvas.getContext('2d');
   context.fillStyle = '#999999';
-  context.fillRect(0, 0, 1024, 1024);
+  context.fillRect(0, 0, canvas.width, canvas.height);
   const random = randomSequence(103);
-  for (let y = 0; y < 1024; y++) {
+  for (let y = 0; y < canvas.height; y++) {
     const shade = Math.floor(205 + random() * 35);
     context.fillStyle = `rgb(${shade} ${shade} ${shade})`;
-    context.fillRect(0, y, 1024, 1);
+    context.fillRect(0, y, canvas.width, 1);
   }
   const texture = new THREE.CanvasTexture(canvas);
   texture.wrapS = texture.wrapT = THREE.RepeatWrapping;
@@ -71,13 +73,13 @@ function brushedTexture() {
 }
 
 try {
-  const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
-  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: lowPower ? 'low-power' : 'high-performance' });
+  renderer.setPixelRatio(Math.min(devicePixelRatio, lowPower ? 1.25 : 2));
   renderer.setClearColor(0x000000, 0);
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
   renderer.toneMappingExposure = 1.0;
-  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.enabled = !lowPower;
   renderer.shadowMap.type = THREE.VSMShadowMap;
   RectAreaLightUniformsLib.init();
   renderer.domElement.setAttribute('aria-label', 'Three-dimensional concept door pull on a walnut panel. Use the view buttons to rotate and zoom.');
@@ -90,7 +92,7 @@ try {
   camera.position.copy(startPosition);
   const controls = new OrbitControls(camera, renderer.domElement);
   controls.target.set(0, -0.05, 0.35);
-  controls.enableDamping = !reducedMotion.matches;
+  controls.enableDamping = !lowPower && !reducedMotion.matches;
   controls.dampingFactor = 0.08;
   controls.enablePan = false;
   controls.minDistance = 5.8;
@@ -106,7 +108,7 @@ try {
 
   const pmrem = new THREE.PMREMGenerator(renderer);
   const environment = new RoomEnvironment();
-  const environmentMap = pmrem.fromScene(environment, 0.05);
+  const environmentMap = pmrem.fromScene(environment, 0.05, 0.1, 100, { size: lowPower ? 64 : 256 });
   scene.environment = environmentMap.texture;
   environment.dispose();
   pmrem.dispose();
@@ -115,8 +117,8 @@ try {
   scene.add(hemi);
   const key = new THREE.SpotLight(0xffedcc, 55, 35, Math.PI / 5, 0.65, 1.5);
   key.position.set(-3.5, 6.5, 6);
-  key.castShadow = true;
-  key.shadow.mapSize.set(2048, 2048);
+  key.castShadow = !lowPower;
+  key.shadow.mapSize.set(lowPower ? 512 : 2048, lowPower ? 512 : 2048);
   key.shadow.bias = -0.0003;
   key.shadow.normalBias = 0.03;
   key.shadow.blurSamples = 12;
@@ -135,14 +137,14 @@ try {
   const group = new THREE.Group();
   scene.add(group);
   const woodMap = walnutTexture();
-  woodMap.anisotropy = Math.min(8, renderer.capabilities.getMaxAnisotropy());
+  woodMap.anisotropy = Math.min(lowPower ? 2 : 8, renderer.capabilities.getMaxAnisotropy());
   const grain = brushedTexture();
   const wood = new THREE.MeshStandardMaterial({ map: woodMap, color: 0x76614d, roughness: 0.49, metalness: 0, bumpMap: woodMap, bumpScale: 0.009 });
   const darkWood = new THREE.MeshStandardMaterial({ color: 0x38291f, roughness: 0.62 });
   const metal = new THREE.MeshPhysicalMaterial({ color: 0xc3a365, metalness: 1, roughness: 0.38, roughnessMap: grain, bumpMap: grain, bumpScale: 0.0007, envMapIntensity: 1.8, clearcoat: 0.06, clearcoatRoughness: 0.35 });
   const darkMetal = new THREE.MeshStandardMaterial({ color: 0x383b32, roughness: 0.5, metalness: 0.65 });
 
-  const panel = new THREE.Mesh(new RoundedBoxGeometry(3.8, 5.25, 0.3, 5, 0.05), wood);
+  const panel = new THREE.Mesh(new RoundedBoxGeometry(3.8, 5.25, 0.3, lowPower ? 2 : 5, 0.05), wood);
   panel.castShadow = true;
   panel.receiveShadow = true;
   group.add(panel);
@@ -175,7 +177,7 @@ try {
   group.add(mounts, grip);
 
   function cylinder(radius, depth, material, x, y, z, parent) {
-    const mesh = new THREE.Mesh(new THREE.CylinderGeometry(radius, radius, depth, 80), material);
+    const mesh = new THREE.Mesh(new THREE.CylinderGeometry(radius, radius, depth, lowPower ? 24 : 80), material);
     mesh.rotation.x = Math.PI / 2;
     mesh.position.set(x, y, z);
     mesh.castShadow = true;
@@ -186,7 +188,7 @@ try {
 
   for (const y of [-1.48, 1.48]) {
     cylinder(0.31, 0.075, metal, 0, y, 0.215, mounts);
-    const ring = new THREE.Mesh(new THREE.TorusGeometry(0.285, 0.012, 12, 80), metal);
+    const ring = new THREE.Mesh(new THREE.TorusGeometry(0.285, 0.012, lowPower ? 6 : 12, lowPower ? 32 : 80), metal);
     ring.position.set(0, y, 0.258);
     mounts.add(ring);
     cylinder(0.12, 0.19, metal, 0, y, 0.345, mounts);
@@ -207,7 +209,7 @@ try {
     new THREE.Vector3(0, 1.08, 0.9), new THREE.Vector3(0, 1.36, 0.84),
     new THREE.Vector3(0, 1.48, 0.63), new THREE.Vector3(0, 1.48, 0.4),
   ]);
-  const handle = new THREE.Mesh(new THREE.TubeGeometry(curve, 180, 0.115, 48, false), metal);
+  const handle = new THREE.Mesh(new THREE.TubeGeometry(curve, lowPower ? 56 : 180, 0.115, lowPower ? 16 : 48, false), metal);
   handle.castShadow = true;
   handle.receiveShadow = true;
   grip.add(handle);
@@ -231,11 +233,12 @@ try {
   let lastTime = 0;
   let frame = 0;
   let inView = true;
+  let active = true;
   const desiredColor = new THREE.Color(finishes.brass.color);
   const pointerCue = root.querySelector('#pointer-cue');
 
   function requestRender() {
-    if (!frame && inView && !document.hidden) frame = requestAnimationFrame(render);
+    if (!frame && active && inView && !document.hidden) frame = requestAnimationFrame(render);
   }
 
   function approach(object, key, target, smoothing, epsilon = 0.0001) {
@@ -250,6 +253,7 @@ try {
 
   function render(time) {
     frame = 0;
+    if (!active || document.hidden) return;
     const dt = Math.min(0.05, (time - (lastTime || time - 16)) / 1000);
     lastTime = time;
     const smoothing = 1 - Math.exp(-dt * 8);
@@ -300,7 +304,7 @@ try {
   });
 
   viewer.addEventListener('pointermove', (event) => {
-    if (!finePointer.matches) return;
+    if (!finePointer.matches || !active) return;
     const rect = viewer.getBoundingClientRect();
     const x = event.clientX - rect.left;
     const y = event.clientY - rect.top;
@@ -374,7 +378,7 @@ try {
   }, { threshold: 0.01 }).observe(viewer);
   document.addEventListener('visibilitychange', () => { lastTime = 0; requestRender(); });
   reducedMotion.addEventListener('change', () => {
-    controls.enableDamping = !reducedMotion.matches;
+    controls.enableDamping = !lowPower && !reducedMotion.matches;
     requestRender();
   });
   renderer.domElement.addEventListener('webglcontextlost', event => {
@@ -388,6 +392,7 @@ try {
     if (frame) cancelAnimationFrame(frame);
     frame = 0;
     inView = false;
+    root.dispatchEvent(new Event('viewer-unavailable'));
   });
 
   resize();
@@ -397,9 +402,25 @@ try {
   viewer.dataset.ready = 'true';
   viewer.dataset.finish = 'brass';
   viewer.dataset.exploded = 'false';
+  viewer.dataset.quality = lowPower ? 'light' : 'full';
   root.querySelectorAll('button, fieldset').forEach(control => { control.disabled = false; });
   if (!finePointer.matches) root.querySelector('#viewer-hint').textContent = 'DRAG TO ROTATE · USE THE BUTTONS TO ZOOM';
   requestRender();
+  return {
+    pause() {
+      active = false;
+      controls.enabled = false;
+      viewer.classList.remove('has-pointer', 'is-dragging');
+      if (frame) cancelAnimationFrame(frame);
+      frame = 0;
+    },
+    resume() {
+      active = true;
+      controls.enabled = true;
+      lastTime = 0;
+      requestRender();
+    },
+  };
 } catch (error) {
   console.error('Unable to initialize the New Era depth study:', error);
   root.querySelector('#loading-state').hidden = true;

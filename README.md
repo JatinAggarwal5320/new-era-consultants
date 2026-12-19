@@ -33,7 +33,7 @@ and this output directory. No production deployment has been performed.
 - Seven collection entrances and eight selected designs on the homepage.
 - A searchable directory of 158 designs across 16 families, with category routes, sorting and progressive browsing.
 - Individual design pages with larger images, related pieces and reference-specific email enquiries.
-- A deferred 3D hardware study with rotation, zoom, finish selection, and layer separation.
+- An adaptive 3D hardware study with rotation, zoom, finish selection and layer separation. Phones activate it on request and can close it to resume ordinary scrolling.
 - Room selection and an optional hotspot explorer with a video walkthrough.
 - Email links to `sales.newera23@gmail.com`; no phone number is displayed.
 - Mobile navigation, native modal dialogs, focus restoration, reduced-motion support,
@@ -82,5 +82,7 @@ are a later content milestone.
 The static production build and Chromium checks cover gallery switching, image
 loading, room hotspots, video playback stopping on close, scoped 3D controls,
 mobile navigation and focus restoration, reduced motion, and unavailable WebGL.
-Layouts were checked at widths from 320 to 1920 pixels. See
+Layouts were checked at widths from 320 to 1920 pixels. Mobile scrolling also has
+a touch-specific rendering path and controlled performance checks; see
+`docs/mobile-performance.md`. See
 `docs/collection-milestone.md` and `docs/previews/verification.json` for the current validation scope.

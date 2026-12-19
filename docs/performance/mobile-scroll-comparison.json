@@ -1,0 +1,63 @@
+{
+  "baselineCommit": "72670dd",
+  "environment": {
+    "browser": "Headless Chromium, touch emulation",
+    "viewportCSSPixels": [
+      393,
+      852
+    ],
+    "deviceScaleFactor": 2,
+    "cpuThrottlingRate": 6,
+    "gestures": 11,
+    "gestureDistanceCSSPixels": 650,
+    "gestureSpeedCSSPixelsPerSecond": 900,
+    "measurements": "Post-load scrolling window; both builds served locally"
+  },
+  "before": {
+    "scrollY": 4559,
+    "scrollHeight": 7552,
+    "frameCount": 503,
+    "p95FrameMs": 42.5,
+    "longFramesOver50ms": 18,
+    "longTaskCount": 13,
+    "longTaskTotalMs": 5030,
+    "maxLongTaskMs": 1192,
+    "lcpMs": 528,
+    "threeModuleLoaded": true,
+    "canvasCount": 1,
+    "resourceBytes": 1725176,
+    "ScriptDuration": 0.136956,
+    "TaskDuration": 8.054404,
+    "LayoutDuration": 0.004219999999999974,
+    "RecalcStyleDuration": 1.7391510000000001,
+    "RecalcStyleCount": 684,
+    "LayoutCount": 4,
+    "heapMB": 10.04935073852539,
+    "target": "http://127.0.0.1:4323/",
+    "errors": []
+  },
+  "after": {
+    "scrollY": 6471,
+    "scrollHeight": 7323,
+    "frameCount": 1185,
+    "p95FrameMs": 9.200000000000728,
+    "longFramesOver50ms": 0,
+    "longTaskCount": 0,
+    "longTaskTotalMs": 0,
+    "maxLongTaskMs": 0,
+    "lcpMs": 252,
+    "threeModuleLoaded": false,
+    "canvasCount": 0,
+    "resourceBytes": 797490,
+    "ScriptDuration": 0.02741,
+    "TaskDuration": 0.5806800000000001,
+    "LayoutDuration": 0.005874999999999991,
+    "RecalcStyleDuration": 0.04157100000000001,
+    "RecalcStyleCount": 1508,
+    "LayoutCount": 24,
+    "heapMB": 0.8523788452148438,
+    "target": "http://127.0.0.1:4322/",
+    "errors": []
+  },
+  "limitations": "Controlled development measurements. Not a physical Redmi benchmark or a guarantee for every device. The baseline swipe sequence is intercepted by the 3D canvas; the fixed sequence reaches the page bottom."
+}

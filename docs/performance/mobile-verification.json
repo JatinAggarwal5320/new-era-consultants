@@ -1,0 +1,60 @@
+{
+  "checks": [
+    "Touch header has no live backdrop blur",
+    "Touch hero has no moving image layer",
+    "Touch cards have no perspective layer",
+    "Background uses static raster instead of SVG filters",
+    "3D is opt-in on a touchscreen",
+    "No 3D module or canvas while browsing",
+    "Swipe over the poster scrolls the page",
+    "Scrolling does not write inherited progress variables",
+    "Scrolling on mobile does not update parallax",
+    "Tap loads the interactive model",
+    "Phone viewer selects lightweight quality",
+    "Phone canvas caps render resolution",
+    "Lightweight 3D finishes visibly change",
+    "Lightweight layer controls work",
+    "Close restores the scrollable image",
+    "Closed canvas does not capture touch",
+    "Reopening reuses a single WebGL canvas",
+    "Real room explorer still opens",
+    "Mobile navigation still locks background",
+    "Mobile navigation releases background",
+    "Mobile catalogue search still works",
+    "Mobile category filtering still works",
+    "Desktop retains mouse-driven hero motion",
+    "Desktop retains blurred header",
+    "Desktop still starts 3D on approach",
+    "Desktop finish controls still work",
+    "Hardware layout fits widths from 320 to 1440",
+    "Reduced motion does not automatically start 3D",
+    "Unavailable WebGL retains the poster and normal browsing",
+    "No page errors during normal mobile and desktop flows",
+    "Phone collection thumbnails use appropriately smaller variants",
+    "Antialiased lightweight viewer still activates, changes finish, closes and reopens"
+  ],
+  "errors": [],
+  "widths": [
+    {
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "width": 393,
+      "scroll": 393
+    },
+    {
+      "width": 800,
+      "scroll": 800
+    },
+    {
+      "width": 801,
+      "scroll": 801
+    },
+    {
+      "width": 1440,
+      "scroll": 1440
+    }
+  ],
+  "finishPixelChange": 17613
+}

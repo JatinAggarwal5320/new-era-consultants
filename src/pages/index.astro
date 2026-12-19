@@ -45,7 +45,7 @@ const email = 'sales.newera23@gmail.com';
     <section class="collections-section page-width section-space" id="collections" aria-labelledby="collections-heading">
       <div class="section-heading"><div><p class="eyebrow">FURNITURE & FITTED INTERIORS</p><h2 id="collections-heading">The Collections</h2><Ornament compact /></div><p>Discover the range, room by room.</p></div>
       <div class="collection-grid">{collections.map((collection, index) => <a href={collectionHref(collection.id)} class:list={['collection-card', 'depth-surface', { 'object-card': collection.kind === 'object' }]} data-depth="0.7" data-reveal style={`--reveal-delay:${index % 3 * 80}ms`}>
-        <span class="collection-image"><Photo name={collection.image} alt={`${collection.title} design reference`} sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 29vw" /><span class="card-number">0{index + 1}</span><span class="round-arrow"><Arrow /></span><span class="collection-corners" aria-hidden="true"></span></span>
+        <span class="collection-image"><Photo name={collection.image} alt={`${collection.title} design reference`} sizes="(max-width: 800px) 42vw, 28vw" /><span class="card-number">0{index + 1}</span><span class="round-arrow"><Arrow /></span><span class="collection-corners" aria-hidden="true"></span></span>
         <span class="collection-title">{collection.title}</span><span class="collection-subtitle">{collection.subtitle}</span><span class="collection-count">{collection.count} DESIGNS</span>
       </a>)}</div>
     </section>
